@@ -21,7 +21,7 @@ From a stock EdgeTX radio to editing models on your phone, in about 20 minutes. 
 2. Copy the whole card to the computer, at least `/MODELS` and `/RADIO`.
 3. Note which EdgeTX version you're on (**SYS › Version**), so you can go back to it if you ever want to.
 
-Flashing replaces only the firmware. Your models and settings stay on the SD card.
+Flashing replaces the firmware. EdgeTX converts your models on first load, so keep the backup: going back needs it.
 
 ## Step 2. Download the firmware for your radio
 
@@ -94,8 +94,8 @@ You're set up. Next: [Finding your way around](UserManual/03-finding-your-way.md
 
 ---
 
-**Going back:** flash your previous firmware (stock EdgeTX or an earlier UltraEdge release) the same way, and copy your
-SD card backup back if you need to.
+**Going back:** flash your previous firmware (stock EdgeTX or an earlier UltraEdge release) the same way, and restore your
+SD card backup.
 
 **Help:** [ultraedge.app/help](https://ultraedge.app/help), [GitHub issues](https://github.com/50UR4V/UltraEdge-app/issues), or **System › Feedback › Report a bug** in
 the app.

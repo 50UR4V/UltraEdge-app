@@ -34,7 +34,7 @@ distributed only through Google Play; there are no APK downloads here, and the a
 - Flight logs copied off the radio, with charts and a GPS track in the app
 - Lua tools such as ExpressLRS configuration, run inside the app
 - **Wireless:** connect over Bluetooth through an UltraEdge wireless module in the radio's module bay (Pocket, Zorro,
-  TX16S), or on AUX1 as a do-it-yourself option ([manual](UserManual/16-wireless.md))
+  TX16S; QX7 / QX7S with the model's Internal RF Off), or on AUX1 as a do-it-yourself option ([manual](UserManual/16-wireless.md))
 - Setup Assistants for wings and tails; trims as in EdgeTX, with µs values and trim commands
 - Optional backup to your own Google Drive, 3D flight replay and Recovery assist
 - UltraSim, a quad and wing simulator flown with your radio's sticks
@@ -46,7 +46,7 @@ black-and-white radios, full builds on colour radios. Tested in flight on Pocket
 ([Supported radios](https://ultraedge.app/radios)). **Beta:** app 1.8.0
 ([join open testing](https://play.google.com/apps/testing/com.ultraedge.companion)) with firmware
 [v1.3.0](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.3.0) (pre-release, every radio): recorded flights on the
-phone, UltraRadar, start-up checks on the phone and a radio that protects a live model. Want
+phone, UltraRadar (ExpressLRS), start-up checks on the phone and a radio that protects a live model. Want
 the radio's own menus on Pocket, Zorro or QX7? Use the
 [v1.1.2.4](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.1.2.4) full builds. Details:
 [User Manual › Which version?](UserManual/README.md#which-version)
@@ -62,12 +62,12 @@ the radio's own menus on Pocket, Zorro or QX7? Use the
 For the app, download the first two in **System › Downloads** and import the others in **System › Phone storage**.
 For the radio itself, copy them to its SD card with a card reader.
 
-| What | Where | Status with UltraEdge |
+| What | Where | In the UltraEdge app |
 |---|---|---|
-| EdgeTX sound pack (voice prompts) | [EdgeTX/edgetx-sdcard-sounds releases](https://github.com/EdgeTX/edgetx-sdcard-sounds/releases) | ✅ Verified |
-| iNav telemetry widget (Lua) | [iNavFlight/OpenTX-Telemetry-Widget](https://github.com/iNavFlight/OpenTX-Telemetry-Widget) | ✅ Verified |
-| ExpressLRS configuration (Lua) | [ExpressLRS Lua how-to](https://www.expresslrs.org/quick-start/transmitters/lua-howto/) | ✅ Verified |
-| Betaflight TX Lua scripts | [betaflight/betaflight-tx-lua-scripts](https://github.com/betaflight/betaflight-tx-lua-scripts) | ⚠️ Unverified |
+| EdgeTX sound pack (voice prompts) | [EdgeTX/edgetx-sdcard-sounds releases](https://github.com/EdgeTX/edgetx-sdcard-sounds/releases) | Works in the app |
+| iNav telemetry widget (Lua) | [iNavFlight/OpenTX-Telemetry-Widget](https://github.com/iNavFlight/OpenTX-Telemetry-Widget) | Works in the app |
+| ExpressLRS configuration (Lua) | [ExpressLRS Lua how-to](https://www.expresslrs.org/quick-start/transmitters/lua-howto/) | Works in the app |
+| Betaflight TX Lua scripts | [betaflight/betaflight-tx-lua-scripts](https://github.com/betaflight/betaflight-tx-lua-scripts) | Not tested in the app |
 | Yaapu FrSky telemetry (Lua) | [yaapu/FrskyTelemetryScript](https://github.com/yaapu/FrskyTelemetryScript) | Runs on the radio; not yet in the app (compiled `.luac` packages) |
 
 ## Screenshots
@@ -90,9 +90,6 @@ For the radio itself, copy them to its SD card with a card reader.
   [ultraedge-mounts/baylink](https://github.com/50UR4V/ultraedge-mounts/tree/main/baylink), setup in the
   [manual](UserManual/16-wireless.md). RF test: [Running a Bluetooth bridge beside ExpressLRS](docs/rf-tests/2026-11-11-tx16s-ble/README.md).
 - [ultraedge-mounts](https://github.com/50UR4V/ultraedge-mounts): 3D-printable phone mounts and Baylink shells.
-
-**Where it's going:** the app is the first step toward a modular radio, where the gimbals, switches and case you like
-stay while the screen, processing and RF can be upgraded. Nothing beyond the app and firmware is available yet.
 
 ## Privacy and licences
 UltraEdge needs no account. Google sign-in is optional, only for backups to your own Google Drive. The app uses the

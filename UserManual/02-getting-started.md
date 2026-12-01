@@ -49,8 +49,8 @@ menu on the radio, it shows:
 
 ## 1. Back up first
 
-Before flashing, copy the whole SD card (especially `/MODELS` and `/RADIO`) to a computer. Flashing replaces only
-the firmware, so your models and settings stay on the SD card.
+Before flashing, copy the whole SD card (especially `/MODELS` and `/RADIO`) to a computer. Flashing replaces the
+firmware; EdgeTX converts your models on first load, so keep the backup: going back needs it.
 
 Firmware v1.3.0 is built on the current EdgeTX main line. EdgeTX converts each model to the new format the first time
 it loads it, and keeps the old file as a `.bak` copy. To go back to v1.2.2, flash v1.2.2 and restore the SD card

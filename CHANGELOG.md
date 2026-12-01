@@ -1,14 +1,14 @@
 # Changelog
 
-*Production = Google Play production, hardware-verified. Beta = Google Play open testing, early access to the next
-version. In release 1.6 both tracks run the same app.*
+*Production = Google Play production, tested in flight. Beta = Google Play open testing, early access to the next
+version.*
 
 ## v1.8.0 — Beta · December 2026
 *Open testing; production stays on 1.7.1 for now.* Pairs with UltraEdge firmware **v1.3.0** (pre-release, every radio);
 v1.2.2 still works, without the v1.3.0 features.
 - **Every flight is recorded on the phone.** While the radio is connected, the app saves each flight's telemetry as an
   EdgeTX log, so a lost model's last position is already on the phone. On by default.
-- **UltraRadar** walks you to a downed model on foot by its radio signal. Start it from Recovery assist; the app guides
+- **UltraRadar** walks you to a downed model on foot by its radio signal (ExpressLRS). Start it from Recovery assist; the app guides
   you with turn and leg cues and restores your transmitter power when you find it.
 - **Baylink:** pairing takes one prompt, the module reconnects by itself, and you can use several modules: the one
   switched on connects. With firmware v1.3.0 the radio's ULTRAEDGE screen has Pair a phone and Forget phones.
@@ -18,6 +18,14 @@ v1.2.2 still works, without the v1.3.0 features.
   and the app tells you why.
 - **Downloads queue up**, with a notice when each one finishes or fails.
 - **UltraSim** draws on the GPU: lighting, surface detail, shadows and glow.
+- **Focus while flying** silences calls and notifications while you fly or use UltraSim, and turns off again after.
+  **Screen follows the radio** keeps the phone's screen on and at full brightness while the radio is linked.
+- **Setup Assistants** show a drawing of your model for each question, seen from behind or from the front.
+- **Downloads** is a two-pane page with links to each item's original project.
+- Telemetry sensors appear in every source list; Lua widgets run in the Home zones; the Home model image has Fit or
+  Fill.
+- **BLE bay and an external module** (firmware v1.3.0): choosing the BLE bay sets External RF to None, and the old
+  module setup comes back when you switch away.
 - Updates keep your models, files and settings.
 
 ## v1.7.1 — Production and Beta · November 2026
