@@ -43,8 +43,10 @@ distributed only through Google Play; there are no APK downloads here, and the a
 **Production:** app 1.7.1 ([Google Play](https://play.google.com/store/apps/details?id=com.ultraedge.companion)) with
 firmware [v1.2.2](https://github.com/50UR4V/edgetx-ue/releases/latest) for 56 EdgeTX radios: companion builds on
 black-and-white radios, full builds on colour radios. Tested in flight on Pocket, Zorro, TX16S and QX7
-([Supported radios](https://ultraedge.app/radios)). **Beta:** app 1.7.1
-([join open testing](https://play.google.com/apps/testing/com.ultraedge.companion)), the same app and firmware. Want
+([Supported radios](https://ultraedge.app/radios)). **Beta:** app 1.8.0
+([join open testing](https://play.google.com/apps/testing/com.ultraedge.companion)) with firmware
+[v1.3.0](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.3.0) (pre-release, every radio): recorded flights on the
+phone, UltraRadar, start-up checks on the phone and a radio that protects a live model. Want
 the radio's own menus on Pocket, Zorro or QX7? Use the
 [v1.1.2.4](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.1.2.4) full builds. Details:
 [User Manual › Which version?](UserManual/README.md#which-version)
@@ -96,7 +98,7 @@ stay while the screen, processing and RF can be upgraded. Nothing beyond the app
 UltraEdge needs no account. Google sign-in is optional, only for backups to your own Google Drive. The app uses the
 internet only for what you start (Downloads, the firmware update check, Drive backup, 3D replay maps, the wind lookup)
 and for anonymous install info if you allow it. See the
-[Privacy Policy](https://bampi2k.com/ultraedge/privacy) and [Open-Source Notices](OPEN-SOURCE-NOTICES.md).
+[Privacy Policy](https://ultraedge.app/ultraedge/privacy) and [Open-Source Notices](OPEN-SOURCE-NOTICES.md).
 
 | Part | Licence |
 |---|---|

@@ -58,6 +58,6 @@ install's **Install ID**.
 ## Delete your account and data
 **System › Cloud backup › Delete my account & data** deletes your UltraEdge account and this install's record at once,
 and signs you out. Files in your Drive stay yours: delete them in Google Drive. To remove the app's Drive access, open
-<https://myaccount.google.com/permissions>. Without the app: <https://bampi2k.com/ultraedge/delete-account>.
+<https://myaccount.google.com/permissions>. Without the app: <https://ultraedge.app/ultraedge/delete-account>.
 
-Privacy policy: <https://bampi2k.com/ultraedge/privacy>
+Privacy policy: <https://ultraedge.app/ultraedge/privacy>

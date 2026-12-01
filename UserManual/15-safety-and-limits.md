@@ -15,8 +15,28 @@
 - The firmware is EdgeTX with an additional companion module, so the radio flies exactly as EdgeTX does.
   - **Full builds (TX16S and other colour radios; the v1.1.2.4 fallback on Pocket, Zorro, QX7):** unplug the phone and
     the radio is ordinary EdgeTX, menus included.
-  - **Companion builds (v1.2.1 on Pocket, Zorro, QX7, and other black-and-white radios):** the radio's model and radio-settings menus are removed. Without
+  - **Companion builds (Pocket, Zorro, QX7 and other black-and-white radios):** the radio's model and radio-settings menus are removed. Without
     a working phone you can't change settings, bind or range-check at the field, so carry a spare phone or cable.
+
+### The radio protects a live model
+*Firmware v1.3.0.*
+
+While a receiver is linked, or a module is binding or range-checking, the radio refuses the risky changes from the
+app:
+
+- RF module settings, stick mode, throttle reverse and output reverses (**Outputs › Inverted**), throttle idle,
+- USB mode and AUX1 mode,
+- starting a calibration,
+- changing files in SCRIPTS or WIDGETS.
+
+Other edits, and saving a whole model, still work. **Bind** and **Range test** work while the receiver is linked,
+as on the radio; only one bind or range check runs at a time. Switching models and **＋ New model** also need the throttle at
+idle.
+
+When the radio refuses, the app says what was refused, why and what to do, for example *The radio refused to change
+the stick mode: the model is live (a receiver is linked, or a module is binding or range-checking). Switch the receiver
+off or stop the bind or range check, then Retry.* Tap **Retry** once you have done that, or **Diagnostics** to share
+the log.
 
 ## Not yet in the app
 
@@ -35,4 +55,4 @@ next.
 
 UltraEdge needs no account; Google sign-in is optional, only for backups to your own Google Drive. The app uses the internet only for what you start (Downloads, the firmware update check, Drive backup, the 3D replay's maps, the wind lookup) and for anonymous install info if you allow it. Models, logs and settings stay on the phone and the radio unless you back them up to your Drive. The radio's
 processor ID is reduced to a short fingerprint used only to keep each radio's caches separate, and it is never sent
-anywhere. See the [privacy policy](https://bampi2k.com/ultraedge/privacy).
+anywhere. See the [privacy policy](https://ultraedge.app/ultraedge/privacy).

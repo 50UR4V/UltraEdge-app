@@ -3,8 +3,24 @@
 *Production = Google Play production, hardware-verified. Beta = Google Play open testing, early access to the next
 version. In release 1.6 both tracks run the same app.*
 
+## v1.8.0 — Beta · December 2026
+*Open testing; production stays on 1.7.1 for now.* Pairs with UltraEdge firmware **v1.3.0** (pre-release, every radio);
+v1.2.2 still works, without the v1.3.0 features.
+- **Every flight is recorded on the phone.** While the radio is connected, the app saves each flight's telemetry as an
+  EdgeTX log, so a lost model's last position is already on the phone. On by default.
+- **UltraRadar** walks you to a downed model on foot by its radio signal. Start it from Recovery assist; the app guides
+  you with turn and leg cues and restores your transmitter power when you find it.
+- **Baylink:** pairing takes one prompt, the module reconnects by itself, and you can use several modules: the one
+  switched on connects. With firmware v1.3.0 the radio's ULTRAEDGE screen has Pair a phone and Forget phones.
+- **Start-up checks on the phone** (firmware v1.3.0): throttle, switch, failsafe and the other checks show in the app
+  and can be cleared there; warnings sound on the radio and the phone.
+- **The radio protects a live model** (firmware v1.3.0): while the receiver is linked, the radio refuses risky changes,
+  and the app tells you why.
+- **Downloads queue up**, with a notice when each one finishes or fails.
+- **UltraSim** draws on the GPU: lighting, surface detail, shadows and glow.
+- Updates keep your models, files and settings.
+
 ## v1.7.1 — Production and Beta · November 2026
-<!-- DRAFT for the owner. Trim-command and wireless lines depend on the RC6 radio pass (RELEASE-NOTES-app-v1.7.1.md holds). -->
 *Production and open testing run the same app again.* Pairs with UltraEdge firmware **v1.2.2**; v1.2.1 still works, and
 the app says which features need v1.2.2.
 - **UltraEdge goes wireless.** Connect over Bluetooth through an UltraEdge wireless module (ESP32-C3) in the radio's

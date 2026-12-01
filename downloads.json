@@ -13,7 +13,8 @@
    "size": 5725285,
    "sha256": "5ccd88ba41724bd2a8fbd8021bfa921a94829c8351d43a1a85b31883220f18d6",
    "licence": "GPL-3.0",
-   "source": "https://github.com/iNavFlight/OpenTX-Telemetry-Widget/releases/tag/2.4"
+   "source": "https://github.com/iNavFlight/OpenTX-Telemetry-Widget/releases/tag/2.4",
+   "author": "iNavFlight"
   },
   {
    "id": "lua-sticktime",
@@ -29,7 +30,8 @@
    "licence": "GPL-2.0",
    "source": "https://github.com/juricabi/sticktime/releases/tag/v1.11.0",
    "about": "A 3D FPV quad simulator by juricabi: race AI pilots, freestyle, gate rush. Run it from System › Tools.",
-   "keep": "SCRIPTS/"
+   "keep": "SCRIPTS/",
+   "author": "juricabi"
   },
   {
    "id": "lua-elrs-v3",
@@ -45,7 +47,8 @@
    "licence": "GPL-3.0",
    "source": "https://github.com/ExpressLRS/ExpressLRS/releases/tag/3.6.4",
    "about": "The ExpressLRS 3.x configuration tool: packet rate, power, binding, WiFi update. Run it from System › Tools.",
-   "keep": "SCRIPTS/TOOLS/elrsV3.lua"
+   "keep": "SCRIPTS/TOOLS/elrsV3.lua",
+   "author": "ExpressLRS"
   },
   {
    "id": "lua-elrs-v4",
@@ -61,7 +64,8 @@
    "licence": "GPL-3.0",
    "source": "https://github.com/ExpressLRS/ExpressLRS/releases/tag/4.1.0",
    "about": "The ExpressLRS 4.x configuration tool, for modules and receivers on ELRS 4. Run it from System › Tools.",
-   "keep": "SCRIPTS/TOOLS/elrs.lua"
+   "keep": "SCRIPTS/TOOLS/elrs.lua",
+   "author": "ExpressLRS"
   },
   {
    "id": "ultrasim-pack-1",
@@ -109,7 +113,8 @@
    "size": 10776168,
    "sha256": "e8d246ff445b163005f79bca272d1cdc078e1227d70f594daf18c29768da3c6a",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-cn",
@@ -123,7 +128,8 @@
    "size": 8581595,
    "sha256": "5653cc51f32e9b5b88eab46414ef34187c92ad5b057c8bd35470f673f24eff6a",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-cz",
@@ -137,7 +143,8 @@
    "size": 9451243,
    "sha256": "9fd1c9515168552c7564460456d283d80cd252ab175946c8ff45c48b2bde8b94",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-da",
@@ -151,7 +158,8 @@
    "size": 23422650,
    "sha256": "adda4b669378adf2b33b7f02af3722ce7ef1b79e37367e771811752feb5be19f",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-en",
@@ -165,7 +173,8 @@
    "size": 24574891,
    "sha256": "7ba0755b81b44c14df824bf57e6ba6f4b8b4c77129b77bfb24078b4fc81a4852",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-en_gb-glados",
@@ -179,7 +188,8 @@
    "size": 46575316,
    "sha256": "7264f498b9b189fcf008779c2f66e59e883dc156e4c10587d9764cd71cc67298",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-en_gb-libby",
@@ -193,7 +203,8 @@
    "size": 26696598,
    "sha256": "a58f98d6042191f3480a7f0559b471a970b7c4c405b41db03799aba68f7f7210",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-en_gb-ryan",
@@ -207,7 +218,8 @@
    "size": 22833310,
    "sha256": "a158ee5dd68d2a7206d252406b605114c3cdaa3774564a037e80b71dfaea2f17",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-en_us-guy",
@@ -221,7 +233,8 @@
    "size": 23509755,
    "sha256": "2ff49b8eaed80a963f6a6cd5192b4ab758f7bea07369adda8ce43339fbea25a8",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-en_us-joshua-bardwell",
@@ -235,7 +248,8 @@
    "size": 25874156,
    "sha256": "9831e862703693486b390a00afcdc9ec0469f4e0997ce11527f633f4deee3629",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-en_us-michelle",
@@ -249,7 +263,8 @@
    "size": 23523680,
    "sha256": "713adeb82e7681c7ed3d3df3a5aa98bd6317234430262cef56edf98bda69e2ed",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-en_us-sara",
@@ -263,7 +278,8 @@
    "size": 23106640,
    "sha256": "1652688c43c846b24e6b9c9ee4e5a5b713c3cffb8ee87743eb676416f6a22aad",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-fr",
@@ -277,7 +293,8 @@
    "size": 6214600,
    "sha256": "f4464a8bf9139d58918ebed0de42ffc24088db63b20b1f80f6187fe0f21fdacd",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-de",
@@ -291,7 +308,8 @@
    "size": 7014058,
    "sha256": "9d945ace2750e74330becaebddabfcf5ffbe03b94250365265a50360cac4c391",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-it",
@@ -305,7 +323,8 @@
    "size": 9422345,
    "sha256": "10224b536dda7cd8d3190efdd0615edb0836605a0591cf047c53b0c34cf1fb1a",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-jp",
@@ -319,7 +338,8 @@
    "size": 24310046,
    "sha256": "a29eb16c79e0dc9346e5bce2dd6398dfe6e39dc7a31802376f8c90d45264b1af",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-ko",
@@ -333,7 +353,8 @@
    "size": 50739594,
    "sha256": "aabeeaf1c76f9d82285dfa73e1937c36e6718982b4f25a1e2b22aa773f50412d",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-pl",
@@ -347,7 +368,8 @@
    "size": 40721524,
    "sha256": "ca236f3ef846e0b9a00e63f7bdb0778e99b7254f50b664a67b2d997ede9c0aa3",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-pt",
@@ -361,7 +383,8 @@
    "size": 15794077,
    "sha256": "8db396d93cab11d54c399145dde35a0660851192afaa08bb08dcdb16a2296cec",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-ru",
@@ -375,7 +398,8 @@
    "size": 9512808,
    "sha256": "b15207b4d146db41772d66b8fb9b6cf3aac4ed7687eee8b664fb6963cff86375",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-es",
@@ -389,7 +413,8 @@
    "size": 28410700,
    "sha256": "a4405fb1087656a60c903e458e6f1c3c59a55fc3450507b7c8b53f1a7daa095c",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-es_cl-catalina",
@@ -403,7 +428,8 @@
    "size": 9086622,
    "sha256": "425c8d539112531105e86e61f7963a20e1f9e450db713a94c849444a91553c02",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-se",
@@ -417,7 +443,8 @@
    "size": 31044783,
    "sha256": "6378b5adc559bad9d9324c6c687f786ab7e719262d2e5c7cc0b645c651ac57d7",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-tw",
@@ -431,7 +458,8 @@
    "size": 15954288,
    "sha256": "fc864f55482e762a80a236ba90a4cf73302e646fe0312f87bca846806b7790c1",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-ua-ostap",
@@ -445,7 +473,8 @@
    "size": 9457150,
    "sha256": "5985e64f4104afe25fa77615b8739905b52ae202b3c53dc95657334c7588487b",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   },
   {
    "id": "sounds-ua-polina",
@@ -459,7 +488,8 @@
    "size": 9093271,
    "sha256": "731a6d39dfd71c16d8fbe3d8ed33b2041dd503396c3c8d053f033743ec9f3b76",
    "licence": "GPL-2.0",
-   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3"
+   "source": "https://github.com/EdgeTX/edgetx-sdcard-sounds/releases/tag/v2.12.3",
+   "author": "EdgeTX"
   }
  ]
 }

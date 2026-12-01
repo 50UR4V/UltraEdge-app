@@ -1,6 +1,6 @@
 # UltraEdge — Privacy Policy
 
-**Effective date:** 17 November 2026 · This policy is also published at https://bampi2k.com/ultraedge/privacy
+**Effective date:** 17 November 2026 · This policy is also published at https://ultraedge.app/ultraedge/privacy
 **App:** UltraEdge (`com.ultraedge.companion`)
 **Developer:** Sourav Karmakar
 **Privacy contact:** 50ur4v.x@gmail.com · or open an issue at https://github.com/50UR4V/UltraEdge-app/issues
@@ -86,7 +86,7 @@ Nothing else leaves the phone. Every connection uses HTTPS.
 
 <a id="modules"></a>
 ## Baylink activation (wireless modules)
-<!-- Website: give this heading the anchor #modules (ultraedge.app/privacy links to it). -->
+<!-- Website: give this heading the anchor #modules (ultraedge.app/ultraedge/privacy#modules links to it). -->
 **This section applies only to UltraEdge Baylinks (the wireless modules).** Nothing else in this policy changes for
 pilots who don't activate a module. Flashing the module firmware on ultraedge.app needs no sign-in and sends us nothing.
 
@@ -122,7 +122,7 @@ never shared, and we remove them on request.
   date; sign out or delete your account to stop it.
 - **Or ask us:** e-mail 50ur4v.x@gmail.com with the subject "Delete my UltraEdge data" and your Google e-mail or the
   **Install ID** shown in System › Call-outs and phone › Privacy. We delete the account and record within 30 days and
-  reply when it is done. Steps: https://bampi2k.com/ultraedge/delete-account
+  reply when it is done. Steps: https://ultraedge.app/ultraedge/delete-account
 - **Your Baylinks:** e-mail us with the subject "Delete my UltraEdge data"; we remove your e-mail address and Google
   account ID from the module record within 30 days. The modules keep working.
 - **Your Google Drive files** are yours: delete them in Drive. To remove the app's access to Drive, open

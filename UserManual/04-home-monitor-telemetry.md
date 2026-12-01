@@ -106,3 +106,26 @@ voice pack (**System › Phone storage › Import**). The app carries the words 
 voice pack.
 
 Mute everything with the 🔊 button on Home or **System › Call-outs and phone › Show mute button**.
+
+## Start-up checks and radio alerts
+*Firmware v1.3.0.*
+
+The radio's start-up checks and warnings show on the phone, over any page. Warnings sound on the radio and on the
+phone. The radio's own screen keeps showing them too.
+
+- **Checks** (*Throttle not idle*, *Switches not in position*, *Failsafe not set* and the other start-up checks) fill
+  the screen until they are cleared. While the radio holds its RF output, the screen says **The radio is not
+  transmitting.** Fix the cause on the radio, or clear the check on the phone:
+  - **Throttle and switch checks:** press and hold **Hold to clear** for about 1.5 seconds. A tap sends nothing. The
+    line under the button says what happens next, for example *The radio will transmit with the throttle where it is.*
+  - **Other checks:** tap **Continue**.
+  - A check that says **This one clears on the radio.** can only be cleared on the radio.
+
+  The radio beeps when a check is cleared. If the radio refuses to clear it from the phone, the screen says
+  **Clear it on the radio.**
+- **Notices** (for example *Bind done*) appear as banners at the top. **Dismiss** closes one on the phone and on the
+  radio.
+- **Conditions** (for example *Signal low*, *Telemetry lost*) show as small labels at the top while they last.
+
+A model switch from the app runs the full start-up checks, and the radio holds RF until they are cleared. See
+[Switching models](10-models-and-backups.md#switching-models-top-bar).

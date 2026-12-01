@@ -19,6 +19,9 @@ one-line status, so the screen is also a quick check of the radio, the phone and
 
 Radio cards are dimmed until the radio is attached.
 
+With firmware v1.3.0 the radio refuses some of these changes while the model is live (stick mode, USB and AUX1
+mode, starting a calibration); see [The radio protects a live model](15-safety-and-limits.md#the-radio-protects-a-live-model).
+
 ## Radio Setup
 
 EdgeTX's *RADIO › SETUP*, in two panes: pick a section on the left; its fields appear on the right.
@@ -102,7 +105,9 @@ Settings for this phone only; the radio's own sound, backlight and haptic settin
 - **Show mute button:** shows the 🔊/🔇 button on the flight screens. Turning it off also un-mutes.
 - **Call-out volume:** voice and beep call-outs on the phone.
 - **Voice language** and **voice pack:** the pack lives in [Phone storage › Sounds](12-lua-tools-sd-sounds.md#phone-storage).
-- **Vibration strength** and **screen brightness** while UltraEdge is open (0 = follow the phone).
+- **Vibration strength:** haptic feedback on the phone.
+- **Screen follows the radio** (on by default): while a radio is connected, UltraSim is open or a 3D replay plays, the screen stays on at **Brightness while flying** (Auto = the phone's own). Switch the radio off and the phone goes back to its own brightness and screen timeout, then locks as usual. Switch the radio on again and unlock the phone once: UltraEdge reconnects by itself. Off: the screen stays on whenever UltraEdge is open.
+- **Focus while flying** (Android 10 or newer): while UltraSim is open or a radio is connected, calls and notifications don't pop up over the screen; starred contacts, repeat callers and alarms still ring. The first time a radio connects, UltraEdge offers to turn it on.
 - **Connectivity:** UltraEdge uses the internet only when you ask: **System › Downloads** for a voice pack or a Lua script, and **About radio › Check for firmware update**. Everything else runs over USB.
 
 ## My Radios

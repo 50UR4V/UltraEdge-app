@@ -13,7 +13,7 @@ binding, ExpressLRS Lua, flight logs.
 | | App | Firmware | Status |
 |---|---|---|---|
 | **Production** | 1.7.1 (Google Play) | v1.2.2 (GitHub release, Latest): companion builds on black-and-white radios, full builds on colour radios; wireless (module bay and AUX1) in one file per radio on Pocket, Zorro, TX16S and QX7 | Ready for 56 EdgeTX radios; tested in flight on Pocket, Zorro, TX16S and QX7. See [Supported radios](https://ultraedge.app/radios) |
-| **Beta** | 1.7.1 (Google Play open testing), the same app as production | v1.2.2, the same files | Same as production |
+| **Beta** | 1.8.0 (Google Play open testing) | [v1.3.0](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.3.0) (pre-release), every radio, on the EdgeTX main line: models convert on first load, with a `.bak` copy | Tested in flight on Pocket, Zorro, TX16S and QX7. 1.8.0 also works with v1.2.2, without the v1.3.0 features |
 | **Previous firmware** | 1.7.1 works with it, without the v1.2.2 features (wireless, trim commands, saves that keep the flight) | [v1.2.1](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.2.1) | Tested on TX16S, Pocket, Zorro and QX7 (November 2026) |
 | **Full-build fallback** | 1.7.1 | [v1.1.2.4](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.1.2.4), full build on Pocket, Zorro, QX7 | For pilots who want to keep the radio's own menus |
 
@@ -33,7 +33,7 @@ First time? The [step-by-step quick start](../QUICK-START.md) takes you from a s
 | 8 | [Logic, Functions, GVars & Flight modes](08-logic-functions-gvars-modes.md) | Logical switches, special functions, global variables, flight modes & trims |
 | 9 | [Radio settings](09-radio-settings.md) | Radio Setup, Hardware, Switches, Trainer, **Calibration**, My Radios |
 | 10 | [Models & backups](10-models-and-backups.md) | Manage Models, duplicate/delete/select, library, archives, copy between radios |
-| 11 | [Flight logs](11-flight-logs.md) | Logging, automatic copy, the built-in log viewer (charts + GPS track), importing iNav and ArduPilot logs |
+| 11 | [Flight logs](11-flight-logs.md) | Logging, automatic copy, the built-in log viewer (charts + GPS track), importing iNav and ArduPilot logs, 3D replay and Recovery assist, flights recorded on the phone, UltraRadar |
 | 12 | [Lua, Tools and Phone storage](12-lua-tools-sd-sounds.md) | ExpressLRS Lua, Lua widgets, the radio's SD card (System › Files), importing scripts, the UltraSim FPV simulator, downloading voice packs, UltraSim tracks and Lua scripts (iNav, StickTime, ExpressLRS) |
 | 13 | [Recipes: how do I…?](13-recipes.md) | Step-by-step for the common jobs (see the finder below) |
 | 14 | [Troubleshooting & FAQ](14-troubleshooting-faq.md) | "Can it do X?", fixes for the usual EdgeTX headaches |

@@ -8,7 +8,12 @@ The top bar shows the model the radio is flying, on every page. Tap it to open *
 first, then your favourites (☆), the models you flew recently, then the rest.
 
 - **Press and hold** a model for about a second. A bar fills, then the radio switches. A tap never switches.
-- The radio refuses while the throttle isn't at idle (or a switch warning is open); the picker says so.
+- The radio refuses while the throttle isn't at idle (or a switch warning is open); the picker says so. With
+  firmware v1.3.0 it also refuses while the model is live (a receiver is linked, or a module is binding or
+  range-checking); the app says why and offers **Retry**. See
+  [The radio protects a live model](15-safety-and-limits.md#the-radio-protects-a-live-model).
+- With firmware v1.3.0 the new model's start-up checks then run, and the radio holds RF until they are cleared. See
+  [Start-up checks](04-home-monitor-telemetry.md#start-up-checks-and-radio-alerts).
 - While the radio switches, the bar shows **Switching…**, then **Reading model…** until the radio names its new model.
   It never shows a model the radio isn't flying: if you switch on the radio itself, the app follows. If it can't
   tell, it says **Model unknown** and reads again.
@@ -38,7 +43,8 @@ Tap a model to see its name, file and how many inputs, mixes, sensors and specia
 
 **＋ New model** (under the list) asks the radio to create a **blank model** with its default setup (inputs and mixes
 for the four sticks, the radio's default RF module, a name like *MODEL07*) and switch to it. Your current model is saved
-first. Like switching models, it's refused while the throttle isn't at idle.
+first. Like switching models, it's refused while the throttle isn't at idle and, with firmware v1.3.0, while the
+model is live.
 
 For a model in your **library**:
 
@@ -64,7 +70,9 @@ After Duplicate, Delete, Switch or Restore the list refreshes by itself.
 
 > [!IMPORTANT]
 > **Back up before you flash firmware or change SD content.** Lost models after an upgrade are one of the most
-> common EdgeTX complaints. An UltraEdge archive takes seconds and restores with one tap.
+> common EdgeTX complaints. An UltraEdge archive takes seconds and restores with one tap. Before firmware v1.3.0,
+> also copy the whole SD card to a computer: v1.3.0 converts each model, and going back to v1.2.2 needs that copy
+> (see [Back up first](02-getting-started.md#1-back-up-first)).
 
 ## Copy a model to another radio
 

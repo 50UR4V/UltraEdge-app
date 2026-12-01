@@ -2,11 +2,11 @@
 
 [← Safety & current limits](15-safety-and-limits.md) · [Contents](README.md) · [Next: Cloud backup & account →](17-cloud-backup-and-account.md)
 
-*App 1.7.1 and UltraEdge firmware v1.2.2 or newer.*
+*App 1.8 and UltraEdge firmware v1.3.0. Firmware v1.2.2 also works, without the radio's **Pair a phone** and **Forget
+phones** (section 5) and without the External RF step for the bay (section 3).*
 
-Love UltraEdge but hate cables? **UltraEdge Wireless is here.** An **UltraEdge Baylink** (the wireless module) in the
-radio's module bay links the radio and the app over Bluetooth. Everything you do over USB works the same way: read and save models,
-telemetry, Lua, flight logs.
+An **UltraEdge Baylink** (the wireless module) in the radio's module bay links the radio and the app over Bluetooth.
+Everything you do over USB works the same way: read and save models, telemetry, Lua, flight logs.
 
 The radio still flies on its own. The module only carries the app's messages, exactly like the USB cable does; the
 radio checks and saves every change itself.
@@ -15,7 +15,7 @@ radio checks and saves every change itself.
 
 | | |
 |---|---|
-| **Radio** | A radio with a module bay and UltraEdge firmware v1.2.2: RadioMaster **Pocket** or **Zorro** (nano bay), RadioMaster **TX16S** (JR bay). FrSky **QX7 / QX7S** (JR bay): only with the model's Internal RF Off (section 3). Other radios with a bay: later ([Supported radios](https://github.com/50UR4V/edgetx-ue/blob/ultraedge/SUPPORTED-RADIOS.md)) |
+| **Radio** | A radio with a module bay and UltraEdge firmware v1.3.0 (or v1.2.2): RadioMaster **Pocket** or **Zorro** (nano bay), RadioMaster **TX16S** (JR bay). FrSky **QX7 / QX7S** (JR bay): only with the model's Internal RF Off (section 3). Other radios with a bay: see [Supported radios](https://github.com/50UR4V/edgetx-ue/blob/ultraedge/SUPPORTED-RADIOS.md) |
 | **Firmware** | One file per radio. It carries the bay link and AUX1, so nothing is chosen when you flash and you can add a module later. A QX7 whose Bluetooth module has been replaced by the C3 uses the `-auxmod` file (modified radios only) |
 | **Module** | An UltraEdge Baylink: an ESP32-C3 board in a printed shell that fits the bay ([2-in-1 or Pocket shell](https://github.com/50UR4V/ultraedge-mounts/tree/main/baylink), CC BY-SA 4.0). Do-it-yourself option, a **Baylink on AUX1**: the same kind of board wired to the radio's **AUX1** port, on radios that have one (TX16S, Pocket, Zorro); section 4 has the steps |
 | **Phone** | Android with Bluetooth LE. Android asks for **Nearby devices** (Android 12 and later) or **Location** (Android 11 and older, only to find the module) |
@@ -48,8 +48,19 @@ Master/CPPM Module), takes the bay back, and the Bluetooth link stops while that
    Or on the radio: open the **ULTRAEDGE** screen (black-and-white radios: hold **MDL** or **SYS**; TX16S: **SYS › Radio
    settings › UltraEdge**) and set **Connect: BLE bay**. On a black-and-white radio a long **ENTER** saves it as the
    default for the next start; on the TX16S use **Save as default**.
+   If this model's External RF uses the bay, see **An external RF module in the bay** below.
 4. Unplug the USB cable. On the connect screen, tap **Connect over Bluetooth**. The app searches for the module and
    connects. The radio's status line says **Bay on, waiting for phone** until it does.
+
+**An external RF module in the bay (firmware v1.3.0).** If you choose **Connect: BLE bay** on the radio while this
+model's External RF uses the bay, the radio sets External RF to Off (its messages call it None) so the Baylink can
+connect. The TX16S asks first
+(**External RF uses the bay**); the Pocket, Zorro and QX7 do it and show **Ext RF set to None (kept)**. This happens only
+while the model is not live (no receiver linked, no bind or range check); otherwise the radio shows **Model live: link
+off first** and changes nothing. The radio keeps the model's previous module setup. When you choose a USB mode or
+**BLE AUX** again, it offers that setup back: the TX16S asks **Put External RF back?**, the other radios put it back and
+show **Ext RF restored**. If you changed External RF yourself in the meantime, the kept setup is dropped. The internal
+RF module is never touched.
 
 **Switching models.** Before the app switches to a model that uses the bay (an external RF module or a bay trainer), it
 warns you: switching ends the Bluetooth link; reconnect by USB. The radio asks the same before it loads such a model from
@@ -82,37 +93,63 @@ middle of a save.
 ## 5. Pairing
 The module talks only to phones it has paired with, and the link is encrypted. A phone can pair only while the module's
 **pairing window** is open, for **2 minutes**:
-- after the radio is switched on, while the module has **no paired phone yet** (a new module, or after you cleared it,
-  below);
-- after a **short press of the module's BOOT button**, to add another phone. The phones already paired stay paired.
+- after the radio is switched on, while the module has **no paired phone yet** (a new module, or after **Forget
+  phones**, below);
+- after **Pair a phone** on the radio's ULTRAEDGE screen, **Let another phone pair** in the app, or a short press of the
+  module's BOOT button. The phones already paired stay paired.
 
 While the window is open the module's LED blinks fast. It lets in one phone, then closes.
 
+**On the radio (firmware v1.3.0).** The ULTRAEDGE screen shows **Pair a phone** and **Forget phones** while Connect is on
+**BLE bay** or **BLE AUX** and the module answers the radio. On a black-and-white radio, move to them with the roller (or
+UP/DOWN) and press **ENTER**; **Forget phones** asks again (**ENT again: forget phones**), and **EXIT** cancels. On the
+TX16S, tap the button; **Forget phones** asks first (**Forget phones?**). The status line then counts the 2 minutes
+down.
+
 **First time:**
-1. Switch the radio on and keep the phone close. If the USB setup (section 3, steps 1–3) took longer than 2 minutes,
-   switch the radio off and on again now, so the window is open.
-2. Connect over Bluetooth (section 3 or 4). The app lists the UltraEdge modules in range: **Choose your radio's wireless
-   module**. Each line says **ready to pair** or **pairing closed**; pick yours (just switched on, ready to pair,
-   usually the strongest signal).
-3. Accept Android's pairing request.
+1. Turn off Do Not Disturb (Focus) on the phone. Android's pairing request arrives as a notification, and Do Not
+   Disturb hides it. The app's own **Focus while flying** stays off by itself while the phone pairs.
+2. Switch the radio on and keep the phone close. If more than 2 minutes have passed, choose **Pair a phone** on the
+   radio, press the module's BOOT button once, or switch the radio off and on again (a module with no paired phone).
+3. Connect over Bluetooth (section 3 or 4). The app lists the UltraEdge modules in range: **Choose your radio's wireless
+   module**. Each line says **ready to pair** or **pairing closed**; pick yours (ready to pair, usually the strongest
+   signal).
+4. Accept Android's pairing request. It is the only one. No pop-up? Pull down your notifications and tap the Bluetooth
+   pairing request.
 
-The app **remembers** that module for this radio and from then on connects only to it, without asking. If your module
-isn't in range but others are, the app says so and lets you choose once.
+The app **remembers** that module and from then on connects to it without asking. Other pilots' modules at the field
+never pop up a chooser; only a module **ready to pair** (a new one, or with its window open) is offered.
 
-**A second phone:** press BOOT on the module once, then pair the new phone as above. A module remembers up to 4 phones;
-when a fifth pairs, the oldest is forgotten.
+**Reconnecting.** Once you have tapped **Connect over Bluetooth**, the app keeps searching while no radio is connected
+and shows **Searching for UE-…** with the names of your modules (**Stop searching** ends it). It connects as soon as one
+of them is switched on, with no tap. After a drop (out of range, the radio switched off and on), it goes straight back
+to the same module. If a link fails right after connecting, the app tries once more by itself, then keeps searching.
+**Search now** starts the search over at once and tries every module again, including one held back by a failed pairing
+(the search line names it).
 
-> [!NOTE]
-> In a closed shell the BOOT button can't be reached, so a Baylink in the bay takes **one phone**. Switching the phone
-> means making the module forget every phone (below) and pairing the new one.
+**Several Baylinks.** Pair each module once, as above. The app remembers all of them and connects to whichever one is
+switched on. With two or more on, it takes the one you chose with **Use this one**, else the one you used last.
 
-**Forget a module on this phone:** **System › Call-outs and phone › Wireless module › Forget this module**. The app
-removes it and Android's pairing with it; the next connection asks you to choose again.
+**A second phone:** on the phone that is already paired, open **System › Call-outs and phone › Wireless module** and tap
+**Let another phone pair**. Or choose **Pair a phone** on the radio. The window opens for 2 minutes; pair the new phone
+as above. Meanwhile the paired phone steps aside and shows **UE-… is pairing another phone — reconnects when it's
+done**, with **Connect now** to take the link back at once. A module remembers up to 4 phones; when a fifth pairs, the
+oldest is forgotten.
 
-**Make the module forget every phone:** hold BOOT for **10 seconds**, or switch the radio **on and off three times in a
-row, each time within 10 seconds** (for a module you can't reach, in a case or a bay). The module then accepts a new
-phone for 2 minutes. Every phone has to pair again. This is also the way out when your phone is **lost** or replaced:
-the lost phone can't connect any more.
+**A new phone, the old one lost or reset:** choose **Pair a phone** on the radio (or press the module's BOOT button once),
+then pair the new phone.
+
+**Your modules:** **System › Call-outs and phone › Wireless module** lists every module this phone remembers: its name,
+serial, radio, when you last used it, its licence and how many of its 4 phone places it uses. Each has:
+- **Use this one**: ends the current link and connects to this module, and prefers it whenever it is on;
+- **Forget this module**: while the app is connected to it, the module forgets this phone and the phone forgets the
+  module, both at once. When it isn't connected, the app only removes it from the list: both keep their pairing, so
+  choosing it again connects at once. Neither side ever forgets alone.
+
+**Make the module forget every phone:** on the radio's ULTRAEDGE screen choose **Forget phones** and confirm, or hold
+BOOT for **10 seconds**. The module restarts and accepts a new phone for 2 minutes. Every phone has to pair again. Do this when
+you sell or lend the module, or when a lost phone must never connect again. Switching the radio on and off does not
+clear phones.
 
 **Try it on a friend's radio.** Your friend's radio needs UltraEdge firmware first (stock EdgeTX can't talk to the
 Baylink). They back up their SD card and firmware, flash UltraEdge ([FLASHING](https://github.com/50UR4V/edgetx-ue/blob/ultraedge/FLASHING.md))
@@ -124,13 +161,15 @@ RF Off (**Module bay** in the app sets UE-BLE).
 to free your slot. Its licence belongs to the module, so it works for the new owner, who can move it to their own name
 with **Activate on my account**.
 
-If something goes wrong the app says what and waits for **Retry**:
+A short hiccup never costs you the pairing. If the module has forgotten your phone and its pairing window is open, the
+app pairs again by itself: accept the one pairing request. A problem with one module shows on that module's row and
+doesn't stop the app connecting to your other modules. The app says what happened and what to do:
 
 | The app says | What to do |
 |---|---|
-| **… isn't accepting a new phone** | The pairing window is closed. Switch the radio off and on (a module with no paired phone), or press BOOT once, then tap Retry |
-| **… no longer knows this phone** | The module's pairings were cleared. Open the window as above and tap Retry: the app pairs again |
-| **Pairing with … didn't finish** | Tap Retry and accept the phone's pairing request |
+| **… isn't accepting a new phone** | The pairing window is closed. Press the module's BOOT button once or choose **Pair a phone** on the radio's ULTRAEDGE screen, then tap **Retry**. The app doesn't start a pairing while the window is closed, so no pairing request appears. |
+| **… doesn't recognise this phone** | The module has forgotten this phone. Press BOOT once or choose **Pair a phone** on the radio, then tap **Retry**: the app pairs again by itself. |
+| **Pairing with … didn't finish** | Tap **Retry** and accept the phone's pairing request (section 5, **First time**, steps 1 and 4) |
 
 > [!NOTE]
 > While the window is open, anyone in range could pair first. The window closes after one phone, so you would notice:
@@ -215,7 +254,7 @@ If you used `/UE/AUXARM.TXT` before, its switch is carried over the first time.
 | **The radio says Bay used by model RF** | This model has an external RF module or a bay trainer. Load a model with External RF Off |
 | **The radio says Bay: internal RF on** (QX7) | Set this model's Internal RF to Off for the bay link (section 3). Turn it back on before you fly that model |
 | **Bluetooth permission is needed** | Allow Nearby devices (or Location on Android 11 and older) for UltraEdge in Android's settings |
-| **The Bluetooth link to the module dropped** | Out of range, or `arm_switch` turned it off. Tap **Connect over Bluetooth** again; an edit that wasn't confirmed offers **Retry** |
+| **The Bluetooth link to the module dropped** | Out of range, or `arm_switch` turned it off. The app reconnects by itself when the module is back; **Search now** starts at once. An edit that wasn't confirmed offers **Retry** |
 | **AUX port used for something else** | AUX1 is set to another mode on the radio. Change it there if you want wireless |
 | **Couldn't reach the UltraEdge server** | Check the phone's internet connection and tap **Try again**, or tap **Use email instead** |
 | **Activation was refused** (reported stolen, already used for another account, 5 Baylinks already) | The page says why. Tap **Email support** if you think it is wrong. For a request already used, tap **Make a new request** first |
@@ -224,4 +263,6 @@ If you used `/UE/AUXARM.TXT` before, its switch is carried over the first time.
 | **This module's firmware can't be activated from the app yet** | Update the module firmware first (section 6), then activate |
 | **This module's firmware is too old to activate or update over Bluetooth** | Update it once over USB with the web flasher on ultraedge.app (section 2), then activate |
 | **Support asked for a new request** | Tap **Make a new request** and send it. The request you sent before stops working |
-| **The app doesn't find my module, but another one** | The app connects only to the module it remembers. If you changed modules, choose the new one when asked, or Forget the old one (section 5) |
+| **The app doesn't find my module, but another one** | The app connects only to modules it remembers. To add a module, choose **Pair a phone** on that radio (or press its BOOT button once): the app offers it as **ready to pair** (section 5) |
+| **No pairing request appears** | Do Not Disturb hides it, or it went to the notifications (section 5, **First time**, steps 1 and 4) |
+| **It connects to the wrong radio** | Two of your radios are on. Tap **Use this one** on the right module (section 5), or switch the other radio off |

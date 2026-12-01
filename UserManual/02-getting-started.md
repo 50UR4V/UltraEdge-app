@@ -12,18 +12,22 @@
 
 ## Supported radios
 
-UltraEdge is **made for any EdgeTX radio**. Firmware v1.2.2 is ready for 56 EdgeTX radios and
-tested in flight on the four below. [Supported radios](https://ultraedge.app/radios)
+UltraEdge is **made for any EdgeTX radio**. Firmware v1.2.2 (production) and v1.3.0 (beta) are ready for 56 EdgeTX
+radios and tested in flight on the four below. [Supported radios](https://ultraedge.app/radios)
 shows each radio's build. For another language or build option, build your own file with the
 [firmware builder](https://github.com/50UR4V/ultraedge-firmware-builder) (a form on GitHub, nothing to install), or ask on
 [GitHub issues](https://github.com/50UR4V/UltraEdge-app/issues).
 
-| Radio | Firmware v1.2.1 (production and beta) | Full-build fallback ([v1.1.2.4](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.1.2.4)) |
+| Radio | Firmware v1.2.2 / v1.3.0 | Full-build fallback ([v1.1.2.4](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.1.2.4)) |
 |---|---|---|
 | RadioMaster **Pocket** | Companion build | Full build: all EdgeTX menus *plus* UltraEdge |
 | RadioMaster **Zorro** | Companion build | Full build |
 | FrSky **QX7 / QX7S (not the ACCESS model)** | Companion build | Full build |
-| RadioMaster **TX16S** | Full build | Not needed: v1.2.1 is already a full build |
+| RadioMaster **TX16S** | Full build | Not needed: already a full build |
+
+App 1.8.0 also works with firmware v1.2.2. You then don't get the firmware 1.3.0 features:
+[start-up checks on the phone](04-home-monitor-telemetry.md#start-up-checks-and-radio-alerts) and
+[the radio protecting a live model](15-safety-and-limits.md#the-radio-protects-a-live-model).
 
 **Companion builds** remove the radio's own model and radio-settings menus. That frees space for UltraEdge, and on a
 128×64 screen you'd use the phone for those settings anyway.
@@ -45,18 +49,23 @@ menu on the radio, it shows:
 
 ## 1. Back up first
 
-Before flashing, copy the radio's SD card (especially `/MODELS` and `/RADIO`) to a computer. Flashing replaces only
+Before flashing, copy the whole SD card (especially `/MODELS` and `/RADIO`) to a computer. Flashing replaces only
 the firmware, so your models and settings stay on the SD card.
+
+Firmware v1.3.0 is built on the current EdgeTX main line. EdgeTX converts each model to the new format the first time
+it loads it, and keeps the old file as a `.bak` copy. To go back to v1.2.2, flash v1.2.2 and restore the SD card
+backup you made before flashing v1.3.0.
 
 ## 2. Flash the UltraEdge firmware
 
 Download the `.bin` (or `.uf2` for H750 radios) for your radio from the
-[EdgeTX-UE releases](https://github.com/50UR4V/edgetx-ue/releases) and check it against `SHA256SUMS.txt`. Flash it
-with **EdgeTX Buddy** (<https://buddy.edgetx.org>, *Flash local firmware*, radio in DFU mode) or from the radio's own
-bootloader (copy the file to `/FIRMWARE` on the SD card, then *Write Firmware*; this works on companion builds too).
-The steps for each method, including STM32 DFU tools, are in
-[FLASHING.md](https://github.com/50UR4V/edgetx-ue/blob/ultraedge/FLASHING.md) on the firmware repo; `.uf2` radios
-are in the same FLASHING.md.
+[latest release](https://github.com/50UR4V/edgetx-ue/releases/latest) (production, app 1.7.1) or the
+[v1.3.0 pre-release](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.3.0) (beta, app 1.8.0), and check it against
+`SHA256SUMS.txt`.
+Flash it with **EdgeTX Buddy** (<https://buddy.edgetx.org>, *Flash local firmware*, radio in DFU mode) or from the
+radio's own bootloader (copy the file to `/FIRMWARE` on the SD card, then *Write Firmware*; this works on companion
+builds too). The steps for each method, including STM32 DFU tools and `.uf2` radios, are in FLASHING.md on the same
+release page.
 
 After flashing, the radio boots into EdgeTX as normal. To confirm what's installed: full builds show
 `ultraedge-<radio>` and `UE <version>` on **SYS › Version**; companion builds show the same lines on the **UltraEdge**
@@ -110,8 +119,8 @@ Install **UltraEdge** from Google Play.
 ## 5. Calibrate (companion builds, first time)
 
 Open **System › Hardware › Calibration** and follow the two
-steps (centre, then move to the extremes). See
-[Calibration](09-radio-settings.md#calibration).
+steps (centre, then move to the extremes). Switch the receiver off first: with firmware v1.3.0 the radio won't start
+a calibration while a receiver is linked. See [Calibration](09-radio-settings.md#calibration).
 
 ## 6. Learn your way around
 
