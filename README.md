@@ -107,3 +107,5 @@ and for anonymous install info if you allow it. See the
 ## Support
 [Open an issue](https://github.com/50UR4V/UltraEdge-app/issues) for a bug or a request. Attach the diagnostics log
 (**System › Diagnostics › Share log**) and, for firmware problems, your radio's Version page lines.
+
+FrSky, RadioMaster, ExpressLRS and other product names are trademarks of their respective owners.
