@@ -3,8 +3,17 @@
 *Production = Google Play production, tested in flight. Beta = Google Play open testing, early access to the next
 version.*
 
+## v1.8.1 — Production and beta · December 2026
+Pairs with UltraEdge firmware **v1.3.0** (Latest, every radio); v1.2.2 still works, without the v1.3.0 features.
+Everything in v1.8.0 below is now in production, plus:
+- **UltraSim and Lua tools** open normally again; in the 1.8.0 beta from Google Play they closed as soon as they started.
+- **UltraSim** runs its flight model as compiled code inside the app; it flies the same, and aircraft and track packs
+  are still downloads.
+- **Manage Models › Drive** has a settings button for cloud backup.
+- Updates keep your models, files and settings.
+
 ## v1.8.0 — Beta · December 2026
-*Open testing; production stays on 1.7.1 for now.* Pairs with UltraEdge firmware **v1.3.0** (pre-release, every radio);
+*Open testing only; production got all of this in 1.8.1.* Pairs with UltraEdge firmware **v1.3.0** (every radio);
 v1.2.2 still works, without the v1.3.0 features.
 - **Every flight is recorded on the phone.** While the radio is connected, the app saves each flight's telemetry as an
   EdgeTX log, so a lost model's last position is already on the phone. On by default.

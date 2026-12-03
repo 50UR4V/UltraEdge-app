@@ -12,9 +12,9 @@ binding, ExpressLRS Lua, flight logs.
 
 | | App | Firmware | Status |
 |---|---|---|---|
-| **Production** | 1.7.1 (Google Play) | v1.2.2 (GitHub release, Latest): companion builds on black-and-white radios, full builds on colour radios; wireless (module bay and AUX1) in one file per radio on Pocket, Zorro, TX16S and QX7 | Ready for 56 EdgeTX radios; tested in flight on Pocket, Zorro, TX16S and QX7. See [Supported radios](https://ultraedge.app/radios) |
-| **Beta** | 1.8.0 (Google Play open testing) | [v1.3.0](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.3.0) (pre-release), every radio, on the EdgeTX main line: models convert on first load, with a `.bak` copy | Tested in flight on Pocket, Zorro, TX16S and QX7. 1.8.0 also works with v1.2.2, without the v1.3.0 features |
-| **Previous firmware** | 1.7.1 works with it, without the v1.2.2 features (wireless, trim commands, saves that keep the flight) | [v1.2.1](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.2.1) | Tested on TX16S, Pocket, Zorro and QX7 (November 2026) |
+| **Production** | 1.8.1 (Google Play) | [v1.3.0](https://github.com/50UR4V/edgetx-ue/releases/latest) (GitHub release, Latest), every radio, on the EdgeTX main line: models convert on first load, with a `.bak` copy; companion builds on black-and-white radios, full builds on colour radios | Ready for 56 EdgeTX radios; tested in flight on Pocket, Zorro, TX16S and QX7. See [Supported radios](https://ultraedge.app/radios) |
+| **Beta** | 1.8.1 (Google Play open testing) | the same v1.3.0 | Same feature level as production |
+| **Previous firmware** | 1.8.1 works with it, without the v1.3.0 features (start-up checks on the phone, the radio protecting a live model) | [v1.2.2](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.2.2), on EdgeTX 3.0-dev | Going back from v1.3.0 means restoring your SD card backup |
 | **Full-build fallback** | 1.7.1 | [v1.1.2.4](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.1.2.4), full build on Pocket, Zorro, QX7 | For pilots who want to keep the radio's own menus |
 
 ## Contents

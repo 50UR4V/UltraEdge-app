@@ -25,7 +25,7 @@ shows each radio's build. For another language or build option, build your own f
 | FrSky **QX7 / QX7S (not the ACCESS model)** | Companion build | Full build |
 | RadioMaster **TX16S** | Full build | Not needed: already a full build |
 
-App 1.8.0 also works with firmware v1.2.2. You then don't get the firmware 1.3.0 features:
+App 1.8.1 also works with firmware v1.2.2. You then don't get the firmware 1.3.0 features:
 [start-up checks on the phone](04-home-monitor-telemetry.md#start-up-checks-and-radio-alerts) and
 [the radio protecting a live model](15-safety-and-limits.md#the-radio-protects-a-live-model).
 
@@ -59,8 +59,7 @@ backup you made before flashing v1.3.0.
 ## 2. Flash the UltraEdge firmware
 
 Download the `.bin` (or `.uf2` for H750 radios) for your radio from the
-[latest release](https://github.com/50UR4V/edgetx-ue/releases/latest) (production, app 1.7.1) or the
-[v1.3.0 pre-release](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.3.0) (beta, app 1.8.0), and check it against
+[latest release](https://github.com/50UR4V/edgetx-ue/releases/latest) (v1.3.0, for app 1.8.1), and check it against
 `SHA256SUMS.txt`.
 Flash it with **EdgeTX Buddy** (<https://buddy.edgetx.org>, *Flash local firmware*, radio in DFU mode) or from the
 radio's own bootloader (copy the file to `/FIRMWARE` on the SD card, then *Write Firmware*; this works on companion
