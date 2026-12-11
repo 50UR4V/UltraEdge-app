@@ -51,7 +51,7 @@
 |---|---|
 | **"Throttle not idle" at every power-on** | Lower the throttle (with firmware v1.3.0 you can also [clear it on the phone](04-home-monitor-telemetry.md#start-up-checks-and-radio-alerts)), or (only if you know why) turn off **Model › Pre-flight checks › Throttle warning**. Make sure the throttle isn't reversed by mistake (**Model › Throttle › Reversed**). |
 | **"Switch warning" at power-on** | A switch isn't where the model expects. Move it, or change the expected position in **Model › Pre-flight checks** (or set *No check*). |
-| **"Failsafe not set" warning** | **Model › Internal/External RF › Failsafe**: choose a setting. See the [failsafe recipe](13-recipes.md#failsafe). |
+| **"Failsafe not set" warning** | Shown for FrSky (ACCST D16, ISRM), MULTI and AFHDS modules. **Model › Internal/External RF › Failsafe**: choose a setting. ExpressLRS and Crossfire never show it: their failsafe lives in the flight controller or the receiver. See the [failsafe recipe](13-recipes.md#failsafe). |
 | **Switches don't reach Betaflight** | Every switch needs a **mix onto a channel**. See the [arm switch recipe](13-recipes.md#arm-switch-for-betaflight--inav-aux1--ch5). Check in **Monitor** that the channel moves. |
 | **A servo goes the wrong way** | **Outputs › Inverted** on that channel. |
 | **"Inputs vs Mixes" confusion** | Feel goes in Inputs, routing in Mixes, mechanics in Outputs. See [the three layers](06-inputs-mixes-outputs.md#the-three-layers-in-one-paragraph). |

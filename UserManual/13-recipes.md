@@ -52,13 +52,14 @@ its disarmed position (**Model › Pre-flight checks**, see [Model setup](05-mod
 ## Failsafe
 
 - **ELRS / Crossfire to a flight controller:** set failsafe **in the flight controller** (Betaflight *Failsafe* tab:
-  *Drop* or *Land*; INAV/ArduPilot: *RTH* or *Land*). The radio's failsafe setting has no effect here. Test it: with
-  the propellers off, arm, switch off the radio, and confirm the flight controller reports failsafe.
-- **PWM receivers (servo planes):** **Model › Internal/External RF › Failsafe**:
+  *Drop* or *Land*; INAV/ArduPilot: *RTH* or *Land*). EdgeTX has no failsafe for CRSF modules, so the radio's Failsafe
+  row does nothing and the radio never warns "Failsafe not set". Test it: with the propellers off, arm, switch off
+  the radio, and confirm the flight controller reports failsafe.
+- **ELRS PWM receivers (servo planes):** set failsafe positions in the receiver's own settings (ELRS Lua or WebUI).
+- **FrSky, MULTI or AFHDS receivers (servo planes):** **Model › Internal/External RF › Failsafe**:
   - **Custom**: store the positions you want, with **throttle at idle**.
   - **No pulses**: if your ESC cuts the motor when the signal stops.
   - **Receiver**: if you set failsafe on the receiver itself.
-  - For ELRS PWM receivers, set failsafe positions in the receiver's own settings (ELRS Lua or WebUI).
 - **Test every new model:** switch the radio off with the model powered on the bench. The motor must stop and
   surfaces must go to safe positions.
 

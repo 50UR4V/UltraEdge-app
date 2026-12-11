@@ -134,7 +134,7 @@ the bay).
 | **Type** | The module protocol: CRSF (ExpressLRS/Crossfire), MULTI, PPM, the FrSky protocols, or OFF. The list is the one your radio's firmware supports. |
 | **RX channels** | How many channels to send (8–16) |
 | **First channel** | Usually CH1 |
-| **Failsafe** | *Not set · Hold · Custom · No pulses · Receiver* (see below) |
+| **Failsafe** | *Not set · Hold · Custom · No pulses · Receiver* (see below). Used by FrSky (ACCST D16, ISRM), MULTI and AFHDS modules; ExpressLRS and Crossfire ignore it. |
 | **Bind receiver** | Puts the module in bind mode. Power the receiver in its bind mode as well. |
 | **Range test** | Reduced-power range check (walk 30 m away with the model; controls must still respond) |
 | **Stop** | Ends bind or range test |
@@ -174,7 +174,7 @@ ACCESS registration and receiver slots stay on a radio with its own menus for no
 | **Custom** | Moves each channel to a stored position |
 | **No pulses** | Stops sending signal. The flight controller (Betaflight/INAV/ArduPilot) sees "no signal" and runs *its own* failsafe. |
 | **Receiver** | Uses whatever failsafe is stored in the receiver itself |
-| **Not set** | Nothing chosen yet. EdgeTX warns about this. |
+| **Not set** | Nothing chosen yet. EdgeTX warns about this on modules that use failsafe (FrSky ACCST D16, ISRM, MULTI, AFHDS), never on ExpressLRS or Crossfire. |
 
 **Custom failsafe values** (firmware v1.3.1). With **Custom**, **Set failsafe** opens one row per channel: a value, or
 **Hold** (keep the last) or **No pulses** for that channel. **Set all from current outputs** (EdgeTX's
@@ -182,8 +182,8 @@ ACCESS registration and receiver slots stay on a radio with its own menus for no
 model should go when the link is lost, then tap it. Hold and No pulses stay as they are.
 
 > [!IMPORTANT]
-> **ExpressLRS and Crossfire (CRSF):** the radio's failsafe setting doesn't apply to receivers that talk to a flight
-> controller over a serial link. When the link drops, the receiver stops sending and the **flight controller's**
+> **ExpressLRS and Crossfire (CRSF):** EdgeTX has no failsafe for CRSF modules, so the Failsafe row does nothing here
+> and the radio never warns "Failsafe not set". When the link drops, the receiver stops sending and the **flight controller's**
 > failsafe takes over. Set that up in Betaflight/INAV (e.g. *Drop* or *GPS Rescue*). For ELRS **PWM** receivers,
 > failsafe positions are set in the receiver's own settings (ELRS Lua or WebUI).
 >
