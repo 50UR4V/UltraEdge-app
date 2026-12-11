@@ -14,7 +14,7 @@
 
 **Website:** [ultraedge.app](https://ultraedge.app): start here, the app, firmware for your radio, wireless, UltraSim and help.
 
-**iPhone:** in development. One basic test on a borrowed iPhone so far; [sponsor the testing](https://github.com/sponsors/50UR4V)
+**iPhone:** [sponsor the testing](https://github.com/sponsors/50UR4V)
 to get it to the App Store (planned February 2027, tentative).
 
 Plug the phone into a radio running UltraEdge firmware (EdgeTX plus a small companion module) to edit models, watch
@@ -34,7 +34,7 @@ distributed only through Google Play; there are no APK downloads here, and the a
 - Flight logs copied off the radio, with charts and a GPS track in the app
 - Lua tools such as ExpressLRS configuration, run inside the app
 - **Wireless:** connect over Bluetooth through an UltraEdge wireless module in the radio's module bay (Pocket, Zorro,
-  TX16S; QX7 / QX7S with the model's Internal RF Off), or on AUX1 as a do-it-yourself option ([manual](UserManual/16-wireless.md))
+  TX16S; QX7 / QX7S with the model's Internal RF Off), or on AUX1 on every radio with an AUX port (firmware v1.3.1) ([manual](UserManual/16-wireless.md))
 - Setup Assistants for wings and tails; trims as in EdgeTX, with µs values and trim commands
 - Optional backup to your own Google Drive, 3D flight replay and Recovery assist
 - UltraSim, a quad and wing simulator flown with your radio's sticks

@@ -32,7 +32,7 @@ says "needs newer radio firmware".
 - **USB mode per model:** Manage Models shows a model's own USB mode when it isn't the radio's, and what it does on an
   UltraEdge radio. With firmware v1.3.1 a model set to Storage no longer stops the app connecting over USB.
 - **Firmware v1.3.1 starts and stops more reliably:** the wireless link opens after the radio has started, and a
-  radio that stops responding restarts and reports where it stopped (shown in Diag).
+  radio that stops responding restarts and reports where it stopped (shown in Diagnostics).
 - **RF card on every model switch:** the confirmation shows the target model's RF modules (type, protocol, receiver
   number, failsafe, power) and warns about a type or protocol change and a shared receiver number. After an ELRS
   switch the app checks the module's settings.

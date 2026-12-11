@@ -21,7 +21,7 @@
 | **Fly the model from the phone?** | **No, deliberately.** The phone never sends control signals. |
 | **Which phones?** | Android only: Android 7.0 or newer with USB host (OTG) support. |
 | **Need internet or an account?** | No. Google sign-in is optional, only for [Drive backup](17-cloud-backup-and-account.md). The internet is used only for what you start (Downloads, firmware check, Drive, 3D replay maps, wind lookup) and for anonymous install info if you allow it. |
-| **Which radios?** | Made for any EdgeTX radio. Firmware v1.2.2 (production) and v1.3.0 (beta) are ready for 56 EdgeTX radios and tested in flight on Pocket, Zorro, QX7/QX7S (not ACCESS) and TX16S; see [Supported radios](02-getting-started.md#supported-radios). |
+| **Which radios?** | Made for any EdgeTX radio. Firmware v1.3.1 is ready for 56 EdgeTX radios, tested in flight on Pocket, Zorro, QX7/QX7S (not ACCESS) and TX16S; a community pilot tested the X9D Plus; see [Supported radios](02-getting-started.md#supported-radios). |
 
 ## Connection problems
 
