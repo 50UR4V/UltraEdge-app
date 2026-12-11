@@ -91,6 +91,21 @@ Turn the vario on with a **Vario** special function.
 > **Starting points:** ELRS *RQly* low **70 %**, critical **50 %**. FrSky *RSSI* low **45 dB**, critical **42 dB**.
 > Range-check, then raise them if the warnings come too late.
 
+### The sensor editor
+
+*Firmware v1.3.1.* **⚙ Sensors** edits every field EdgeTX has for a sensor: type, ID and instance, ratio and offset,
+formula and sources (calculated sensors), filter, logging, persistent, auto offset, only positive, cell index and the
+rest. Each sensor shows only the rows its type and formula use, as on the radio.
+
+- **＋ New sensor** adds a **Custom sensor** or a **Calculated sensor** (for example a sum, a cell voltage or a
+  distance) in the first free slot.
+- **Copy sensor** puts a copy in the first free slot.
+- **Delete sensor** and **Delete all sensors** ask first.
+
+Sensors keep their slots: deleting one doesn't move the others, so the special functions and logical switches that use
+them still point at the right sensor. On firmware v1.3.0 you can set label, unit and precision, and the app says the
+rest needs newer radio firmware.
+
 > [!TIP]
 > **No sensors showing up?** The receiver must be bound and powered, and telemetry must be enabled on the link. For
 > ExpressLRS, check the *Telem Ratio* in the ELRS Lua (**System › Tools**). Then press **↻ Discover**.

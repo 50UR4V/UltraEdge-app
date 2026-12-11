@@ -13,11 +13,12 @@ one-line status, so the screen is also a quick check of the radio, the phone and
 | Radio Setup | [Manage Models](10-models-and-backups.md) | Call-outs and phone |
 | Global Functions | [Flight Logs](11-flight-logs.md) | My Radios |
 | Trainer | [Tools](12-lua-tools-sd-sounds.md) | Lua screens |
-| Hardware (with Switches and Calibration) | [Files](12-lua-tools-sd-sounds.md#files) | Diagnostics |
-| About radio | [Phone storage](12-lua-tools-sd-sounds.md#phone-storage) | [Feedback](14-troubleshooting-faq.md#getting-help) |
-| | [Downloads](12-lua-tools-sd-sounds.md#downloads) | About and licences |
+| Hardware (with Switches, Calibration and Ports) | [Files](12-lua-tools-sd-sounds.md#files) | Diagnostics |
+| Analog inputs (firmware v1.3.1) | [Phone storage](12-lua-tools-sd-sounds.md#phone-storage) | [Feedback](14-troubleshooting-faq.md#getting-help) |
+| About radio | [Downloads](12-lua-tools-sd-sounds.md#downloads) | About and licences |
 
-Radio cards are dimmed until the radio is attached.
+Radio cards are dimmed until the radio is attached. **Analog inputs** shows only when the radio's firmware describes it
+(v1.3.1).
 
 With firmware v1.3.0 the radio refuses some of these changes while the model is live (stick mode, USB and AUX1
 mode, starting a calibration); see [The radio protects a live model](15-safety-and-limits.md#the-radio-protects-a-live-model).
@@ -33,10 +34,25 @@ EdgeTX's *RADIO › SETUP*, in two panes: pick a section on the left; its fields
 | **Sound** | Beeps mode, volume, beep volume and length, speaker pitch, wav volume |
 | **Haptic** | Haptic mode, strength, length |
 | **Alarms** | Battery low voltage, inactivity timer, RTC warnings |
-| **Backlight** | Mode, brightness, keys backlight |
-| **Date, time & GPS** | Timezone, adjust clock from GPS, GPS format, units |
-| **Startup & language** | Silent boot, country |
-| **Sticks & ports** | **Stick mode** (Mode 1–4), **USB mode** (Ask / Joystick / Storage / Serial), jack mode |
+| **Backlight** | Mode, **backlight off delay**, brightness, keys backlight |
+| **Date, time & GPS** | **Radio clock**, timezone, adjust clock from GPS, GPS format |
+| **Startup & language** | **Voice language**, silent boot, country, units |
+| **Sticks & ports** | **Stick mode** (Mode 1–4), **default channel order**, **USB mode** (Ask / Joystick / Storage / Serial), jack mode |
+
+The rows in bold, apart from Stick mode and USB mode, need firmware v1.3.1. On v1.3.0 the app shows "needs newer radio
+firmware" in their place.
+
+### Radio clock
+
+The companion firmware has no Date and Time menu, so you set the clock from the app. **Date, time & GPS** shows the
+**Radio clock** and the **Phone clock** side by side. **Set radio clock to phone time** sets the radio to the phone's
+local time. Do it again after a change to or from summer time, or after the radio's clock battery was replaced.
+
+### Voice language
+
+**Voice language** is the radio's language setting. The phone speaks the call-outs with this language's voice pack
+(**System › Downloads**), and **Call-outs and phone › Voice language** follows it. The radio itself keeps English:
+the UltraEdge firmware carries only EdgeTX's English voice.
 
 > [!TIP]
 > **Using the radio as a simulator joystick?** Set **USB mode** to **Ask**. When you plug into a PC you can pick
@@ -62,8 +78,28 @@ a momentary switch. See the [trainer recipe](13-recipes.md#trainer--buddy-box).
 
 ## Hardware
 
-LCD contrast (black-and-white radios), Bluetooth mode, the warning switches (alarm, memory, RSSI-off) and FAI mode.
-It also holds Switches and Calibration, as in EdgeTX.
+LCD contrast (black-and-white radios), **Battery**, Bluetooth mode, the warning switches (alarm, memory, RSSI-off) and FAI
+mode. It also holds Switches, Calibration and, with firmware v1.3.1, the ports, as in EdgeTX.
+
+### Battery
+
+The radio's battery reading can be a little off. Measure the battery with a voltmeter, type the reading into
+**Voltmeter reading**, and the radio sets its calibration so it shows the same. Firmware v1.3.1.
+
+### Ports
+
+*Firmware v1.3.1.* Select the internal module, Bluetooth or a serial port to set it up as in EdgeTX's Hardware menu.
+
+| Row | Meaning |
+|---|---|
+| **Internal module** | The internal RF module's type (and its baud rate where it has one). Changing it starts the current model's internal RF settings afresh, as on the radio; the app asks first. |
+| **Bluetooth name** | The name the radio's Bluetooth module shows to other devices. EdgeTX applies it when the module starts (switch Bluetooth off and on, or restart the radio). |
+| **Serial ports** (AUX1, AUX2 and USB VCP, as your radio has them) | The mode of each port (only the modes your firmware has) and, where the radio has it, the port's power. Check what is connected before you change a mode or switch the power off. |
+| **Antenna** (X-Lite) | Internal or external antenna. Choose external only with an antenna fitted to the external connector. |
+
+The port that carries the UltraEdge link (USB, or AUX1 for the wireless module) can't be changed while the link runs
+through it: change it over the other link, or with the USB cable unplugged. Ports, the internal module and the antenna
+can't change while the model is live (a receiver is linked).
 
 ### Switches
 
@@ -83,6 +119,19 @@ Guided stick, pot and slider calibration, driven from the phone:
 > [!IMPORTANT]
 > On **companion builds** (black-and-white radios such as Pocket, Zorro, QX7) this is **the** place to calibrate; the
 > radio's own calibration menu isn't there. Recalibrate after flashing new firmware or replacing a gimbal.
+
+## Analog inputs
+
+*Firmware v1.3.1.* EdgeTX's hardware setup for the sticks, pots, sliders and switches, on its own **System** card.
+
+| Section | Fields |
+|---|---|
+| **Sticks** | A name for each stick |
+| **Pots and sliders** | Type (the EdgeTX choices for your radio), **Invert**, and a name |
+| **Switches** | The type of each switch, as in EdgeTX |
+
+Leave a name empty for the radio's own label. Recalibrate after changing a type (**Hardware › Calibration**). Types and
+invert can't change while the model is live (a receiver is linked).
 
 ## About radio
 

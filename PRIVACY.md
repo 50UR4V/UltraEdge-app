@@ -65,6 +65,8 @@ Nothing else leaves the phone. Every connection uses HTTPS.
   UltraEdge wireless module. On Android 11 and older, Android requires location permission for a Bluetooth search; the
   app uses it only to find the module and never reads or sends your location for it.
 - **Location** (any Android version): only when you tap **Show my position** in Recovery Assist; foreground only.
+- **Camera:** only while **Switch with QR** is open, to read the sticker on your model. The pictures are read on the
+  phone and never stored or sent.
 - **Internet:** for the features in the table above.
 - **Vibration:** for haptic call-outs.
 

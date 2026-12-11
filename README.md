@@ -40,11 +40,11 @@ distributed only through Google Play; there are no APK downloads here, and the a
 - UltraSim, a quad and wing simulator flown with your radio's sticks
 
 ## Which version?
-**Production:** app 1.8.1 ([Google Play](https://play.google.com/store/apps/details?id=com.ultraedge.companion)) with
-firmware [v1.3.0](https://github.com/50UR4V/edgetx-ue/releases/latest), ready for 56 EdgeTX radios: companion builds on
-black-and-white radios, full builds on colour radios. Tested in flight on Pocket, Zorro, TX16S and QX7
-([Supported radios](https://ultraedge.app/radios)). New: recorded flights on the phone, UltraRadar (ExpressLRS),
-start-up checks on the phone and a radio that protects a live model. **Beta:** the same 1.8.1
+**Production:** app 1.8.2 ([Google Play](https://play.google.com/store/apps/details?id=com.ultraedge.companion)) with
+firmware [v1.3.1](https://github.com/50UR4V/edgetx-ue/releases/latest), ready for 56 EdgeTX radios: companion builds on
+black-and-white radios, full builds on colour radios. Tested in flight on Pocket, Zorro, TX16S and QX7;
+a community pilot tested the X9D Plus ([Supported radios](https://ultraedge.app/radios)). New: radio settings in the app (radio clock, failsafe, RF module,
+sensors, ports), Switch with QR, and Baylink on the AUX port of every radio that has one. **Beta:** the same 1.8.2
 ([join open testing](https://play.google.com/apps/testing/com.ultraedge.companion)). Want
 the radio's own menus on Pocket, Zorro or QX7? Use the
 [v1.1.2.4](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.1.2.4) full builds. Details:

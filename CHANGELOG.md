@@ -3,6 +3,52 @@
 *Production = Google Play production, tested in flight. Beta = Google Play open testing, early access to the next
 version.*
 
+## v1.8.2 — Production and beta · December 2026
+Pairs with UltraEdge firmware **v1.3.1** (every radio). With v1.3.0 the app works as before, and each new radio setting
+says "needs newer radio firmware".
+- **Radio settings from the app** (firmware v1.3.1). The companion firmware has no radio menus, so these EdgeTX settings
+  now live in the app:
+  - **Radio clock:** System › Radio Setup › Date, time & GPS › **Set radio clock to phone time**.
+  - **Battery calibration** from a voltmeter reading, **voice language** (the phone's call-outs follow it), **default
+    channel order** and **backlight off delay**.
+  - **System › Analog inputs:** pot, slider and switch types, invert, stick and pot names.
+  - **System › Hardware:** serial port modes and power, the internal module, the Bluetooth name, the X-Lite's antenna.
+  - **Model › Checklist:** the app shows the model's checklist and releases the radio's checklist check at model load;
+    turning it on and making it interactive needs v1.3.1.
+  - **Failsafe values** per channel, or **Set all from current outputs**.
+  - **RF module detail:** protocol and subtype, receiver number, R9M power, MULTI options, PPM settings.
+  - **Telemetry sensors:** every field, and **＋ New sensor**, **Copy sensor**, **Delete sensor**, **Delete all sensors**.
+- **Baylink on the AUX port** (firmware v1.3.1): the standard file of every radio with an AUX port carries the AUX
+  link: Boxer, GX12, MT12, TX12 MKII, Bumblebee, V14, V14 LCD, X9D, X9D Plus, X9E, X10/X10S, X12S, T15, T16, T18, F16, V16, TX15, GX15, TX16S MK3 and V12. On X9D and X9D Plus, AUX1 is the battery-bay port at RS-232 levels and needs an inverter. The app
+  offers **AUX1 port** on any radio that reports one.
+- **Wireless mod (AUXMOD)** (firmware v1.3.1): a Baylink soldered to the Bluetooth module's serial port becomes AUX1,
+  keeping the module bay free (no Bluetooth trainer). The QX7 file is published; for the Q X7 ACCESS, X9D Plus 2019, X-Lite, X-Lite S/Pro, X9 Lite S and X10 Express, build it with the
+  firmware builder's **Wireless mod (AUXMOD)** choice.
+- **Switch with QR.** Manage Models › model › **▦ Print QR sticker** makes a sticker with the model's name and receiver
+  number. **▦ Switch with QR** in the model switcher reads it with the front camera and switches to that model. For
+  ExpressLRS the app can turn on Model Match while the receiver is connected. Stickers come as an A4 sheet or as
+  50 × 30 mm labels for a label printer, for one model or every model, and **▦ Show QR on screen** shows the code
+  full screen on the phone. Manual chapter 19 covers weatherproofing and how the switch finds the model.
+- **USB mode per model:** Manage Models shows a model's own USB mode when it isn't the radio's, and what it does on an
+  UltraEdge radio. With firmware v1.3.1 a model set to Storage no longer stops the app connecting over USB.
+- **Firmware v1.3.1 starts and stops more reliably:** the wireless link opens after the radio has started, and a
+  radio that stops responding restarts and reports where it stopped (shown in Diag).
+- **RF card on every model switch:** the confirmation shows the target model's RF modules (type, protocol, receiver
+  number, failsafe, power) and warns about a type or protocol change and a shared receiver number. After an ELRS
+  switch the app checks the module's settings.
+- **Shared receiver numbers flagged** in Manage Models (same module type and protocol), with the next free number.
+- **The model list follows the radio.** Models with the same name are told apart, and **⧉ Duplicate on radio** asks for
+  a name. Verified on a QX7 over Baylink.
+- **Phones without USB host** can install the app and connect over Baylink; the Connect screen says when USB isn't
+  available.
+- **Fixes:** Model setup's list showed External RF as OFF after a switch to MULTI; Lua `getModule()` now reports the
+  MULTI protocol; **Let another phone pair** no longer lets its own phone reconnect straight away, and a failed Bluetooth
+  scan is retried with a message; the app says when the Baylink module's firmware is too old to pair
+  another phone; the app no longer calls firmware v1.3.1 newer than it knows.
+- **Baylink module build 1328** is on ultraedge.app/flash and over the air, so **Pair a phone** on the radio and **Let
+  another phone pair** in the app work with the case closed. Verified on a QX7 with an internal module.
+- Updates keep your models, files and settings.
+
 ## v1.8.1 — Production and beta · December 2026
 Pairs with UltraEdge firmware **v1.3.0** (Latest, every radio); v1.2.2 still works, without the v1.3.0 features.
 Everything in v1.8.0 below is now in production, plus:

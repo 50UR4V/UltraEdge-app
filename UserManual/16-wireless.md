@@ -2,8 +2,9 @@
 
 [← Safety & current limits](15-safety-and-limits.md) · [Contents](README.md) · [Next: Cloud backup & account →](17-cloud-backup-and-account.md)
 
-*App 1.8 and UltraEdge firmware v1.3.0. Firmware v1.2.2 also works, without the radio's **Pair a phone** and **Forget
-phones** (section 5) and without the External RF step for the bay (section 3).*
+*App 1.8.2 and UltraEdge firmware v1.3.1. Firmware v1.3.0 has the bay link and AUX1 on Pocket, Zorro, QX7 and TX16S
+only. Firmware v1.2.2 also works, without the radio's **Pair a phone** and **Forget phones** (section 5) and without the
+External RF step for the bay (section 3).*
 
 An **UltraEdge Baylink** (the wireless module) in the radio's module bay links the radio and the app over Bluetooth.
 Everything you do over USB works the same way: read and save models, telemetry, Lua, flight logs.
@@ -15,8 +16,8 @@ radio checks and saves every change itself.
 
 | | |
 |---|---|
-| **Radio** | A radio with a module bay and UltraEdge firmware v1.3.0 (or v1.2.2): RadioMaster **Pocket** or **Zorro** (nano bay), RadioMaster **TX16S** (JR bay). FrSky **QX7 / QX7S** (JR bay): only with the model's Internal RF Off (section 3). Other radios with a bay: see [Supported radios](https://github.com/50UR4V/edgetx-ue/blob/ultraedge/SUPPORTED-RADIOS.md) |
-| **Firmware** | One file per radio. It carries the bay link and AUX1, so nothing is chosen when you flash and you can add a module later. A QX7 whose Bluetooth module has been replaced by the C3 uses the `-auxmod` file (modified radios only) |
+| **Radio** | **In the bay:** RadioMaster **Pocket** or **Zorro** (nano bay), RadioMaster **TX16S** (JR bay), FrSky **QX7 / QX7S** (JR bay, only with the model's Internal RF Off, section 3). **On AUX1:** those four, and with firmware v1.3.1 every radio with an AUX port (section 4). **Wireless mod:** radios whose Bluetooth module sits on a serial port (section 4). The **Wireless** column of [Supported radios](https://github.com/50UR4V/edgetx-ue/blob/ultraedge/SUPPORTED-RADIOS.md) says which link your radio's file has |
+| **Firmware** | One file per radio, nothing to choose when you flash. Pocket, Zorro, QX7 and TX16S files carry the bay link and AUX1; the files of the other radios with an AUX port carry AUX1 (v1.3.1). A radio with the wireless mod needs its AUXMOD file: the QX7's is published (`-auxmod`), the others are built with the firmware builder |
 | **Module** | An UltraEdge Baylink: an ESP32-C3 board in a printed shell that fits the bay ([2-in-1 or Pocket shell](https://github.com/50UR4V/ultraedge-mounts/tree/main/baylink), CC BY-SA 4.0). Do-it-yourself option, a **Baylink on AUX1**: the same kind of board wired to the radio's **AUX1** port, on radios that have one (TX16S, Pocket, Zorro); section 4 has the steps |
 | **Phone** | Android with Bluetooth LE. Android asks for **Nearby devices** (Android 12 and later) or **Location** (Android 11 and older, only to find the module) |
 
@@ -73,7 +74,19 @@ Internal RF Off the model has no RF link, so on a QX7 the Baylink is a **bench l
 Internal RF back on before you fly that model (the Bluetooth link then ends). The radio's status line says **Bay: internal RF on** while it blocks the link.
 
 ## 4. Module on AUX1 (do it yourself)
-On radios with an **AUX1** port (TX16S, Pocket, Zorro) the module can be wired to AUX1 instead of sitting in the bay.
+On radios with an **AUX1** port the module can be wired to AUX1 instead of sitting in the bay: TX16S, Pocket and Zorro,
+and with firmware v1.3.1 also the Boxer, GX12, MT12, TX12 MKII, Bumblebee, V14, V14 LCD, X9D, X9D Plus, X9E, X10/X10S, X12S, T15, T16, T18, F16, V16, TX15, GX15, TX16S MK3 and V12. The AUX link stays dormant until you set AUX1 to UltraEdge (step 2).
+
+> [!NOTE]
+> **X9D and X9D Plus:** AUX1 is the battery-bay serial port, at RS-232 levels. The Baylink needs an inverter between
+> it and the port.
+
+**Wireless mod (AUXMOD).** On the QX7 / QX7S and, with firmware v1.3.1, the Q X7 ACCESS, X9D Plus 2019, X-Lite, X-Lite S/Pro, X9 Lite S and X10 Express, the Bluetooth module sits on a
+serial port inside the radio. A Baylink soldered to that port becomes AUX1, and the module bay stays free for an RF
+module. The radio gives up its Bluetooth trainer, and a factory-fitted Bluetooth module is held off (removing it is the
+sure way). Flash the radio's AUXMOD file: the QX7's is published (`-companion-auxmod.bin`); for the others, use the
+[firmware builder](https://github.com/50UR4V/ultraedge-firmware-builder) and choose **Wireless mod (AUXMOD)**. Only for
+a radio that has the mod. Then follow the steps below.
 1. Connect the phone by **USB** and turn on **Wireless link** (section 3, step 2).
 2. When the app asks **Where is your wireless module?**, tap **AUX1 port**. If AUX1 is off, the app asks the radio to set
    it to **UltraEdge (wireless)**; the radio checks the request and saves the setting itself. If AUX1 is already used for

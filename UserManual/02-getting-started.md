@@ -12,20 +12,21 @@
 
 ## Supported radios
 
-UltraEdge is **made for any EdgeTX radio**. Firmware v1.2.2 (production) and v1.3.0 (beta) are ready for 56 EdgeTX
+UltraEdge is **made for any EdgeTX radio**. Firmware v1.3.1 is ready for 56 EdgeTX
 radios and tested in flight on the four below. [Supported radios](https://ultraedge.app/radios)
 shows each radio's build. For another language or build option, build your own file with the
 [firmware builder](https://github.com/50UR4V/ultraedge-firmware-builder) (a form on GitHub, nothing to install), or ask on
 [GitHub issues](https://github.com/50UR4V/UltraEdge-app/issues).
 
-| Radio | Firmware v1.2.2 / v1.3.0 | Full-build fallback ([v1.1.2.4](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.1.2.4)) |
+| Radio | Firmware v1.3.1 | Full-build fallback ([v1.1.2.4](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.1.2.4)) |
 |---|---|---|
 | RadioMaster **Pocket** | Companion build | Full build: all EdgeTX menus *plus* UltraEdge |
 | RadioMaster **Zorro** | Companion build | Full build |
 | FrSky **QX7 / QX7S (not the ACCESS model)** | Companion build | Full build |
 | RadioMaster **TX16S** | Full build | Not needed: already a full build |
 
-App 1.8.1 also works with firmware v1.2.2. You then don't get the firmware 1.3.0 features:
+App 1.8.2 also works with firmware v1.3.0: each radio setting that needs v1.3.1 says "needs newer radio firmware".
+With v1.2.2 you also don't get the firmware 1.3.0 features:
 [start-up checks on the phone](04-home-monitor-telemetry.md#start-up-checks-and-radio-alerts) and
 [the radio protecting a live model](15-safety-and-limits.md#the-radio-protects-a-live-model).
 
@@ -52,14 +53,14 @@ menu on the radio, it shows:
 Before flashing, copy the whole SD card (especially `/MODELS` and `/RADIO`) to a computer. Flashing replaces the
 firmware; EdgeTX converts your models on first load, so keep the backup: going back needs it.
 
-Firmware v1.3.0 is built on the current EdgeTX main line. EdgeTX converts each model to the new format the first time
+Firmware v1.3.0 and later are built on the current EdgeTX main line. EdgeTX converts each model to the new format the first time
 it loads it, and keeps the old file as a `.bak` copy. To go back to v1.2.2, flash v1.2.2 and restore the SD card
-backup you made before flashing v1.3.0.
+backup you made before your first v1.3 flash.
 
 ## 2. Flash the UltraEdge firmware
 
 Download the `.bin` (or `.uf2` for H750 radios) for your radio from the
-[latest release](https://github.com/50UR4V/edgetx-ue/releases/latest) (v1.3.0, for app 1.8.1), and check it against
+[latest release](https://github.com/50UR4V/edgetx-ue/releases/latest) (v1.3.1, for app 1.8.2), and check it against
 `SHA256SUMS.txt`.
 Flash it with **EdgeTX Buddy** (<https://buddy.edgetx.org>, *Flash local firmware*, radio in DFU mode) or from the
 radio's own bootloader (copy the file to `/FIRMWARE` on the SD card, then *Write Firmware*; this works on companion

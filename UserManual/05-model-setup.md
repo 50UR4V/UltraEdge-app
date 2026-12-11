@@ -17,7 +17,8 @@ the sections on the left, each with a one-line summary, and the selected section
 | **Throttle** | Throttle page | Reverse, Source, Trim idle only, Trim switch |
 | **Pre-flight checks** | Pre-flight page | **Throttle warning**, custom throttle position, the **position each switch must be in**, and **pot/slider** positions at power-on |
 | **Other** | Other page | ADC jitter filter, **Use global functions** (whether this model runs the radio's [global functions](08-logic-functions-gvars-modes.md#global-functions)) |
-| **Internal RF / External RF** | Module page | Type, RX channels, First channel, **Failsafe**, plus the **receiver card** with Bind and Range test |
+| **Checklist** | Checklist page | The model's checklist text; **Checklist** and **Interactive checklist** (firmware v1.3.1) |
+| **Internal RF / External RF** | Module page | Type, protocol and receiver number, RX channels, First channel, **Failsafe**, plus the **receiver card** with Bind and Range test |
 | **Trainer** | Trainer page | **Mode** (master/slave and how the radios connect), plus PPM settings for Slave/Jack |
 
 The list shows a summary of each row (for example *"THs 5:00"* for a timer), so you can check a model without
@@ -108,6 +109,19 @@ on each switch and each pot. The throttle
 > warning only checks the throttle *stick*. Arming is handled by your arm switch and the flight controller (see the
 > [arm switch recipe](13-recipes.md#arm-switch-for-betaflight--inav-aux1--ch5)).
 
+## Checklist
+
+A model's checklist is a text file in the radio's `/MODELS` folder, named after the model (EdgeTX's model notes).
+**Checklist** shows the text in the app, read from the radio's SD card; if the model has no checklist, the page says
+so. This works with firmware v1.3.0 too.
+
+When the checklist is on, the radio holds the model at load until you have read it. The companion firmware has no
+screen for the text, so the app shows it with the other start-up checks, and **Continue** releases the radio, as the
+radio's key would. With **Interactive checklist**, the lines that start with `=` in the file must be ticked one by one
+first.
+
+Turning **Checklist** and **Interactive checklist** on or off from the app needs firmware v1.3.1.
+
 ## RF modules: binding, range check and failsafe
 
 Open **Internal RF** (the built-in module, for example ExpressLRS on a Pocket or Zorro) or **External RF** (a module in
@@ -124,6 +138,19 @@ the bay).
 | **Bind receiver** | Puts the module in bind mode. Power the receiver in its bind mode as well. |
 | **Range test** | Reduced-power range check (walk 30 m away with the model; controls must still respond) |
 | **Stop** | Ends bind or range test |
+
+**Module detail** (firmware v1.3.1). Below Type, the page shows the rows EdgeTX's radio menu shows for that module
+type and protocol: protocol and subtype (for example XJT D16/D8/LR12, the R9M region, the MULTI protocol and subtype),
+the **receiver number**, the R9M's power, the MULTI option, low power and autobind, and the external PPM frame length,
+delay and polarity. MULTI protocols are listed by name, A to Z.
+
+The **receiver number** keeps receivers apart: with Model Match a receiver answers only the model with its number. Give
+each model on the same module and protocol its own number; Manage Models flags shared ones (see
+[Shared receiver numbers](10-models-and-backups.md#shared-receiver-numbers)). Changing the type or protocol re-reads
+the page. RF settings can't change while the model is live (a receiver is linked). If the app saves the whole active
+model while it is live, the radio keeps its own RF, failsafe and receiver number settings, and the app says so.
+
+ACCESS registration and receiver slots stay on a radio with its own menus for now.
 
 **The receiver card** (with firmware v1.2.0 or newer) shows what the module is doing:
 
@@ -148,6 +175,11 @@ the bay).
 | **No pulses** | Stops sending signal. The flight controller (Betaflight/INAV/ArduPilot) sees "no signal" and runs *its own* failsafe. |
 | **Receiver** | Uses whatever failsafe is stored in the receiver itself |
 | **Not set** | Nothing chosen yet. EdgeTX warns about this. |
+
+**Custom failsafe values** (firmware v1.3.1). With **Custom**, **Set failsafe** opens one row per channel: a value, or
+**Hold** (keep the last) or **No pulses** for that channel. **Set all from current outputs** (EdgeTX's
+*Channels => failsafe*) gives every channel of the module its current output: put the sticks and switches where the
+model should go when the link is lost, then tap it. Hold and No pulses stay as they are.
 
 > [!IMPORTANT]
 > **ExpressLRS and Crossfire (CRSF):** the radio's failsafe setting doesn't apply to receivers that talk to a flight

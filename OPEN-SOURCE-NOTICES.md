@@ -47,13 +47,21 @@ The app bundles these typefaces, unmodified, under the [SIL Open Font License, V
 AndroidX Core, AppCompat and DrawerLayout © The Android Open Source Project; the Kotlin standard library,
 Compose Multiplatform (runtime, foundation, UI, resources), kotlinx.coroutines and kotlinx.serialization
 © JetBrains s.r.o. and Kotlin contributors; Ktor (network) © JetBrains s.r.o. and Ktor contributors; **Kable** (Bluetooth LE, the wireless link) © JUUL Labs, Inc.;
-and AndroidX **Credential Manager** and **WorkManager** © The Android Open Source Project, are used under the
-[Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+and AndroidX **Credential Manager**, **WorkManager** and **CameraX** (the camera for Switch with QR) © The Android Open
+Source Project, are used under the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 
 ## Google Play and Google sign-in libraries
 Google Play In-App Updates (`com.google.android.play:app-update`), Google Play services Auth and the Google Identity
 library (`googleid`) are provided by Google under the Android Software Development Kit License and Google's terms of
 service. They show Play's update offer and Google sign-in.
+
+## ML Kit barcode scanning
+Google ML Kit barcode scanning (`com.google.mlkit:barcode-scanning`, the bundled model) reads model stickers in
+Switch with QR on Android. It runs on the phone and is provided by Google under the ML Kit terms of service.
+
+## QR code generator — MIT License
+The model stickers' QR codes are drawn by the app's own Kotlin port of Project Nayuki's QR Code generator library
+(Copyright © Project Nayuki, MIT License, https://www.nayuki.io/page/qr-code-generator-library).
 
 ## Ed25519 signature check — public domain
 The app checks the wireless module's licence and update signatures with its own Kotlin port of TweetNaCl's

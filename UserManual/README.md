@@ -12,9 +12,10 @@ binding, ExpressLRS Lua, flight logs.
 
 | | App | Firmware | Status |
 |---|---|---|---|
-| **Production** | 1.8.1 (Google Play) | [v1.3.0](https://github.com/50UR4V/edgetx-ue/releases/latest) (GitHub release, Latest), every radio, on the EdgeTX main line: models convert on first load, with a `.bak` copy; companion builds on black-and-white radios, full builds on colour radios | Ready for 56 EdgeTX radios; tested in flight on Pocket, Zorro, TX16S and QX7. See [Supported radios](https://ultraedge.app/radios) |
-| **Beta** | 1.8.1 (Google Play open testing) | the same v1.3.0 | Same feature level as production |
-| **Previous firmware** | 1.8.1 works with it, without the v1.3.0 features (start-up checks on the phone, the radio protecting a live model) | [v1.2.2](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.2.2), on EdgeTX 3.0-dev | Going back from v1.3.0 means restoring your SD card backup |
+| **Production** | 1.8.2 (Google Play) | [v1.3.1](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.3.1) (GitHub release), every radio, on the EdgeTX main line; companion builds on black-and-white radios, full builds on colour radios. Radio settings from the app (clock, failsafe values, RF module detail, sensors, ports, analog inputs) need v1.3.1. Every radio with an AUX port has the [AUX link](16-wireless.md#4-module-on-aux1-do-it-yourself) | Ready for 56 EdgeTX radios. See [Supported radios](https://ultraedge.app/radios) |
+| **Beta** | 1.8.2 (Google Play open testing) | the same v1.3.1 | Same feature level as production |
+| **Previous firmware** | 1.8.2 works with it; each radio setting that needs v1.3.1 says "needs newer radio firmware" | [v1.3.0](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.3.0), on the EdgeTX main line | Flash v1.3.1 over it for the new radio settings |
+| **Older firmware** | 1.8.1 | [v1.2.2](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.2.2), on EdgeTX 3.0-dev | Going up to v1.3.x converts models on first load, with a `.bak` copy; going back means restoring your SD card backup |
 | **Full-build fallback** | 1.7.1 | [v1.1.2.4](https://github.com/50UR4V/edgetx-ue/releases/tag/v1.1.2.4), full build on Pocket, Zorro, QX7 | For pilots who want to keep the radio's own menus |
 
 ## Contents
@@ -31,8 +32,8 @@ First time? The [step-by-step quick start](../QUICK-START.md) takes you from a s
 | 6 | [Inputs, Mixes & Outputs](06-inputs-mixes-outputs.md) | Rates & expo, the mixer, servo direction/limits, live response preview |
 | 7 | [Curves](07-curves.md) | Curve editor, presets, mirror |
 | 8 | [Logic, Functions, GVars & Flight modes](08-logic-functions-gvars-modes.md) | Logical switches, special functions, global variables, flight modes & trims |
-| 9 | [Radio settings](09-radio-settings.md) | Radio Setup, Hardware, Switches, Trainer, **Calibration**, My Radios |
-| 10 | [Models & backups](10-models-and-backups.md) | Manage Models, duplicate/delete/select, library, archives, copy between radios |
+| 9 | [Radio settings](09-radio-settings.md) | Radio Setup (with the **radio clock**), Hardware, Switches, Ports, Analog inputs, Trainer, **Calibration**, My Radios |
+| 10 | [Models & backups](10-models-and-backups.md) | Manage Models, duplicate/delete/select, **Switch with QR**, shared receiver numbers, library, archives, copy between radios |
 | 11 | [Flight logs](11-flight-logs.md) | Logging, automatic copy, the built-in log viewer (charts + GPS track), importing iNav and ArduPilot logs, 3D replay and Recovery assist, flights recorded on the phone, UltraRadar |
 | 12 | [Lua, Tools and Phone storage](12-lua-tools-sd-sounds.md) | ExpressLRS Lua, Lua widgets, the radio's SD card (System › Files), importing scripts, the UltraSim FPV simulator, downloading voice packs, UltraSim tracks and Lua scripts (iNav, StickTime, ExpressLRS) |
 | 13 | [Recipes: how do I…?](13-recipes.md) | Step-by-step for the common jobs (see the finder below) |
@@ -41,6 +42,7 @@ First time? The [step-by-step quick start](../QUICK-START.md) takes you from a s
 | 16 | [Wireless](16-wireless.md) | The UltraEdge wireless module in the module bay or on AUX1, turning it on, `/UE/WIRELESS.TXT` |
 | 17 | [Cloud backup & account](17-cloud-backup-and-account.md) | Google Drive backup, optional sign-in, install info, deleting your data |
 | 18 | [Setup Assistants](18-setup-assistants.md) | Wire a flying wing, V-tail, flaperons or crow wing by watching the surfaces |
+| 19 | [Switch with QR](19-switch-with-qr.md) | Print a QR sticker per model, scan it to switch, model match |
 
 ## "How do I…?" finder
 
@@ -52,6 +54,7 @@ First time? The [step-by-step quick start](../QUICK-START.md) takes you from a s
 | Add a **throttle cut** / throttle hold | [Recipe: throttle cut](13-recipes.md#throttle-cut--throttle-hold) |
 | Set up **dual rates & expo** | [Recipe: rates & expo](13-recipes.md#dual-rates--expo-on-a-switch) |
 | Mix a **flying wing (elevons)**, **V-tail**, **flaperons** | [Setup Assistants](18-setup-assistants.md) · [Recipes: wings & tails](13-recipes.md#elevon-flying-wing--delta-mixing) |
+| **Switch models with a QR sticker** on each craft | [Switch with QR](19-switch-with-qr.md) |
 | Connect **without a cable** (Bluetooth) | [Wireless](16-wireless.md) |
 | Back up models and logs to **Google Drive** | [Cloud backup](17-cloud-backup-and-account.md) |
 | See trims in **µs**, reset trims, trims to subtrims | [Trims](05-model-setup.md#trims) · [Trims on Home](04-home-monitor-telemetry.md#trims-on-home) |

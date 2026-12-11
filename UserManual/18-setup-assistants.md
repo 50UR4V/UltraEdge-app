@@ -1,6 +1,6 @@
 # 18. Setup Assistants
 
-[← Cloud backup & account](17-cloud-backup-and-account.md) · [Contents](README.md)
+[← Cloud backup & account](17-cloud-backup-and-account.md) · [Contents](README.md) · [Next: Switch with QR →](19-switch-with-qr.md)
 
 *App 1.7.1; drawings since 1.8.0.* A Setup Assistant wires a wing or tail for you. Mixing a flying wing usually means knowing the channel
 order, the stick mode and which servo is mounted reversed. The assistant asks only what you can see: what the surfaces

@@ -19,6 +19,38 @@ first, then your favourites (☆), the models you flew recently, then the rest.
   tell, it says **Model unknown** and reads again.
 - Copy, delete and labels stay in **Manage models ›**.
 
+### The RF card on a switch
+
+Before the radio switches, the confirmation shows the target model's RF, per module: type, protocol, receiver number,
+failsafe, power and, for an external module, its baud rate, read from the model's file on the radio. If the app can
+only use the phone's saved copy, the card says so: a change made on the radio since then isn't shown. The card warns
+only when something needs a look:
+
+- the module type or protocol is different from the model you are leaving, or the external baud rate changes;
+- the receiver number is 0 on a protocol with Model Match;
+- another model uses the same receiver number on the same module type and protocol (the radio can't tell them apart).
+
+**Switch anyway** goes ahead. After a switch to an ExpressLRS model, the app reads the module's settings (packet rate,
+telemetry ratio, power, Model Match) and shows them on the card. None of this needs new firmware.
+
+### Switch with QR
+
+Stick a QR sticker on each model and switch by showing it to the phone.
+
+1. **Print the sticker:** System › Manage Models › model › **▦ Print QR sticker** makes a PDF with the QR code, the
+   model's name and its receiver number. Print it and stick it on the model.
+2. **Switch:** open the model switcher from the top bar and tap **▦ Switch with QR**. Hold the sticker 15–30 cm in
+   front of the phone's front camera. It reads by itself; there is no button.
+3. The app finds the model by module type, protocol and receiver number, then by name, shows the RF card and switches
+   when you confirm. If several models fit the sticker, pick one from the list.
+
+The first time, the app asks for the camera. Without it, pick the model from the list.
+
+**ExpressLRS Model Match.** With Model Match off, any of your ELRS receivers connects to any ELRS model. After a QR
+switch the app offers **Lock the receiver to this model**: power the model (props off) so the receiver connects, and
+the app turns Model Match on. From then on that receiver answers only this model. For other protocols, if the
+receiver number changed, the app shows how to bind again. The app never binds for you.
+
 ## Manage Models
 
 **System › Manage Models** is EdgeTX's *Model Select* with backups added.
@@ -32,14 +64,27 @@ The list has two sections:
   re-reads the list.
 - **In your library · not on radio**: backups kept on the phone.
 
+The list follows the radio: it shows the models under the names the radio sends, and the **ACTIVE** chip follows the
+model the radio is flying. Models with the same name show their file name, so you can tell them apart.
+
 Tap a model to see its name, file and how many inputs, mixes, sensors and special functions it has. Then:
 
 | Action | What it does |
 |---|---|
 | **✓ Set as active (switch)** | Makes this the model the radio flies. The app then re-reads it. |
-| **⧉ Duplicate on radio** | Makes a copy on the radio, the quickest way to start a new model from a similar one |
+| **⧉ Duplicate on radio** | Makes a copy on the radio, the quickest way to start a new model from a similar one. It asks for the copy's name (prefilled with *-2*, *-3*…); **Cancel** makes no copy. |
 | **🗑 Delete from radio** | Asks to confirm first. You can't delete the active model. |
 | **⤓ Export archive (.zip)** | Saves the model plus its image, logs and scripts as one file you can share or keep |
+| **▦ Print QR sticker** | A sticker for [Switch with QR](#switch-with-qr) |
+
+### Shared receiver numbers
+
+A model that shares its receiver number with another model on the same module type and protocol shows
+**⚠ Receiver number shared**, with the other model's name and the next free number. Model Match can't tell those
+models apart, and ExpressLRS models with the same number also share one set of module settings (packet rate,
+telemetry ratio, power). Change the number in [Model › Internal RF / External RF](05-model-setup.md#rf-modules-binding-range-check-and-failsafe)
+and bind again if your protocol needs it. The check uses the phone's copy of each model: open the others once so the
+phone has a copy.
 
 **＋ New model** (under the list) asks the radio to create a **blank model** with its default setup (inputs and mixes
 for the four sticks, the radio's default RF module, a name like *MODEL07*) and switch to it. Your current model is saved
