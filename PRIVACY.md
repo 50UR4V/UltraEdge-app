@@ -1,6 +1,6 @@
 # UltraEdge — Privacy Policy
 
-**Effective date:** 17 November 2026 · This policy is also published at https://ultraedge.app/ultraedge/privacy
+**Effective date:** 2 January 2027 · This policy is also published at https://ultraedge.app/ultraedge/privacy
 **App:** UltraEdge (`com.ultraedge.companion`)
 **Developer:** Sourav Karmakar
 **Privacy contact:** 50ur4v.x@gmail.com · or open an issue at https://github.com/50UR4V/UltraEdge-app/issues
@@ -13,8 +13,11 @@ production track and on open testing (beta); both have the same features.
 - The app works without an account. Editing models, telemetry, flight logs, Lua, UltraSim, Setup Assistants and the
   wireless link all run between your phone and your radio.
 - Four things are optional and off until you say yes:
-  - **Anonymous install info:** a random install ID, the app and phone versions, and the type and firmware version of
-    each radio you connect. Nothing that identifies you.
+  - **Usage statistics (optional):** to make the app better, UltraEdge can send usage statistics: how long the app is
+    used and connected to a radio, the radio models and firmware versions (with first and last connection dates), the
+    kinds of models, RF modules and flight controllers used, estimated flight time, and which features are used, with
+    the app version and phone model. It is sent under a random install ID. No name, email, location, model files or settings are included, and nothing identifies you.
+    You can turn it off at any time in System › Call-outs and phone › Privacy.
   - **Google sign-in, for backups to your own Google Drive:** your name and e-mail are added to the install record. The
     app can see only the files it creates in your Drive.
   - **Activating a Baylink:** the module's chip ID and your Google account (or the email you send us); we keep them to
@@ -28,7 +31,7 @@ production track and on open testing (beta); both have the same features.
 
 | What | When | Sent to | What is sent |
 |---|---|---|---|
-| Anonymous install info | Only after you tap **Allow** on the first-run card, or while you're signed in with Google; at most once a day | Google (EU region), under a random ID from an anonymous Google sign-in | App version and code, Android version, phone make and model, each connected radio's type and UltraEdge firmware version with its first and last connection date, the version of this notice you agreed to, first and last seen dates |
+| Usage statistics | If you allow it, at most once a day. While you're signed in with Google, the install record is kept up to date without the usage totals unless you allow them | Google (EU region), under a random ID | Totals: app and connected time, model, RF module and flight controller types, estimated flight time, feature-use counts. With them: app and Android version, phone make and model, each radio's type and firmware with its first and last connection date, the version of this notice you agreed to, first and last seen dates |
 | Google sign-in | When you tap **Sign in with Google** | Google; your name and e-mail are added to the install record | Your Google account's name, e-mail address and account ID |
 | Google Drive backup | When you tap **Sync now** / **Back up now**, or once a day if you turn on automatic backup (Wi-Fi only if you choose) | Your own Google Drive | The model files, radio settings and flight logs you back up |
 | 3D flight replay | When you open a replay, after a one-time notice | Cesium (cesium.com) for the 3D engine; Esri (arcgisonline.com) and OpenStreetMap (tile.openstreetmap.org) for map tiles | Ordinary web requests for the map area around the flight. The log itself stays on the phone |
@@ -119,9 +122,9 @@ never shared, and we remove them on request.
 - **The install record** (and your name and e-mail, if you signed in) is kept while you use the app, until you delete it
   or ask us to.
 - **Delete it yourself:** System › Cloud backup › **Delete my account & data** deletes your UltraEdge account and this
-  install's record at once, and signs you out. Turning off **Anonymous install info** (System › Call-outs and phone ›
-  Privacy) stops further updates while you're not signed in. While you're signed in with Google, the record stays up to
-  date; sign out or delete your account to stop it.
+  install's record at once, and signs you out. Turning off **Usage statistics** (System › Call-outs and phone ›
+  Privacy) stops sending and deletes the counts kept on the phone. While you're signed in with Google, the install
+  record (without usage statistics) stays up to date; sign out or delete your account to stop it.
 - **Or ask us:** e-mail 50ur4v.x@gmail.com with the subject "Delete my UltraEdge data" and your Google e-mail or the
   **Install ID** shown in System › Call-outs and phone › Privacy. We delete the account and record within 30 days and
   reply when it is done. Steps: https://ultraedge.app/ultraedge/delete-account
@@ -136,6 +139,9 @@ handle the requests listed above under their own privacy policies. UltraEdge's a
 developer. Navigate, Copy and Share hand data (for example the
 recovery coordinates, or a log file) to an app you choose; that app's policy then applies.
 
+**Website statistics.** ultraedge.app uses Cloudflare Web Analytics to count visits and page speed. It sets no cookies.
+The flasher pages don't use it.
+
 ## Security
 Every connection the app makes uses HTTPS. The install record can be read only by this install's own
 account and by the developer. Files on the phone are kept in the storage Android provides for UltraEdge.
@@ -146,9 +152,11 @@ UltraEdge is a tool for radio-control hobbyists and is not directed at children.
 ## Changes to this policy
 If this policy changes, the new version is posted at this address with a new effective date.
 
-**Earlier versions.** The versions effective 9 and 11 November 2026 covered the app up to version 1.7.0. This version
-adds Baylink activation (in the app and by email), says when the install record is updated for signed-in users, and names the services by what
-you see (Google). We send any earlier version on request.
+**Earlier versions.** The versions effective 9 and 11 November 2026 covered the app up to version 1.7.0. The version
+effective 17 November 2026 added Baylink activation (in the app and by email), said when the install record is updated
+for signed-in users, and named the services by what you see (Google). The version
+effective 31 December 2026 added website statistics. This version replaces the anonymous install info
+with optional usage statistics, asked again on the first start of version 1.9.0. We send any earlier version on request.
 
 ## Contact
 Sourav Karmakar — 50ur4v.x@gmail.com (or https://github.com/50UR4V/UltraEdge-app/issues).

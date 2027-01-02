@@ -4,7 +4,7 @@
 [![Firmware: GPL v2](https://img.shields.io/badge/firmware-GPL%20v2-blue.svg)](https://github.com/50UR4V/edgetx-ue)
 [![Protocol: MIT](https://img.shields.io/badge/protocol-MIT-yellow.svg)](https://github.com/50UR4V/ue-protocol)
 [![User Manual](https://img.shields.io/badge/docs-User%20Manual-2dd4bf.svg)](UserManual/README.md)
-[![iPhone: sponsor the testing](https://img.shields.io/badge/iPhone-sponsor%20the%20testing-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/50UR4V)
+[![Sponsor UltraEdge](https://img.shields.io/badge/sponsor-UltraEdge-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/50UR4V)
 
 **Your Android phone as the touchscreen for your EdgeTX radio, over a USB cable or Bluetooth.**
 
@@ -14,8 +14,8 @@
 
 **Website:** [ultraedge.app](https://ultraedge.app): start here, the app, firmware for your radio, wireless, UltraSim and help.
 
-**iPhone:** [sponsor the testing](https://github.com/sponsors/50UR4V)
-to get it to the App Store (planned February 2027, tentative).
+**Like UltraEdge?** [Sponsor the project](https://github.com/sponsors/50UR4V): it keeps the app free and funds test
+hardware and the iPhone app.
 
 Plug the phone into a radio running UltraEdge firmware (EdgeTX plus a small companion module) to edit models, watch
 telemetry and run Lua tools on a large screen. The radio runs the control loop. The phone edits supported settings,
@@ -93,7 +93,7 @@ For the radio itself, copy them to its SD card with a card reader.
 ## Privacy and licences
 UltraEdge needs no account. Google sign-in is optional, only for backups to your own Google Drive. The app uses the
 internet only for what you start (Downloads, the firmware update check, Drive backup, 3D replay maps, the wind lookup)
-and for anonymous install info if you allow it. See the
+and for anonymous install info and usage statistics, with no personal information, if you allow it. See the
 [Privacy Policy](https://ultraedge.app/ultraedge/privacy) and [Open-Source Notices](OPEN-SOURCE-NOTICES.md).
 
 | Part | Licence |

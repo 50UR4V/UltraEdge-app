@@ -109,7 +109,7 @@ They are not part of the app, and their licences stay with them:
 
 ## Online services the app uses when you ask
 - **Google Play services / Google SDKs** (sign-in and the install record), Apache License 2.0
-  (https://www.apache.org/licenses/LICENSE-2.0): record anonymous install info when you allow it, and link Google
+  (https://www.apache.org/licenses/LICENSE-2.0): record anonymous install info and usage statistics when you allow it, and link Google
   sign-in. They are Google services subject to Google's terms.
 - **CesiumJS** (https://cesium.com/platform/cesiumjs/, © Cesium GS, Inc.), Apache License 2.0: the 3D flight replay loads it
   from Cesium's CDN when you open a replay. Map imagery: Esri World Imagery (© Esri, Maxar, Earthstar Geographics, and the
